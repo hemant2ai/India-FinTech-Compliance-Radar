@@ -166,6 +166,11 @@
       <div class="kpi"><div class="num" id="kpiHealth">—</div><div class="lbl">Healthy Official Feeds</div></div>
     </div>
 
+    <div class="portals" style="border-left: 3px solid var(--med);">
+      <strong>Not Legal Advice:</strong> Unofficial open-source aggregator. Verify full circular PDFs on official portals before acting.
+      <label style="margin-left:auto; cursor:pointer; color:var(--text);"><input id="showNoise" type="checkbox" /> Show routine / statistical (T-Bills, SGB, Money Supply)</label>
+    </div>
+
     <div class="portals">
       <strong>Direct Regulatory Desks:</strong>
       <a href="https://www.rbi.org.in/Scripts/bs_viewcontent.aspx" target="_blank" rel="noopener">RBI Master Directions ↗</a>
@@ -286,9 +291,11 @@
       const ent = document.getElementById("entityFilter").value;
       const act = document.getElementById("actionFilter").value;
       const st = document.getElementById("statusFilter").value;
+      const showNoise = document.getElementById("showNoise").checked;
       const map = loadTriageMap();
 
       currentFiltered = allItems.filter(item => {
+        if (!showNoise && item.is_noise) return false;
         if (reg && item.regulator !== reg) return false;
         if (ent && !(item.applicable_entities || []).includes(ent)) return false;
         if (act && item.action_type !== act) return false;
@@ -421,7 +428,7 @@
       render();
     }
 
-    ["q","regFilter","entityFilter","actionFilter","statusFilter"].forEach(id => {
+    ["q","regFilter","entityFilter","actionFilter","statusFilter","showNoise"].forEach(id => {
       document.getElementById(id).addEventListener(id === "q" ? "input" : "change", render);
     });
     document.getElementById("exportAuditBtn").addEventListener("click", exportAuditCSV);
