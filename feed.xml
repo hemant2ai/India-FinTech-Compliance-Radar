@@ -1,358 +1,428 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>India FinTech Compliance Radar (RBI + SEBI)</title>
+    <title>India FinTech Compliance Radar (RBI, SEBI, PFRDA, IFSCA)</title>
     <link>https://www.rbi.org.in/</link>
-    <description>Unified RBI and SEBI regulatory circulars and press releases.</description>
-    <lastBuildDate>2026-12-09T17:19:37Z</lastBuildDate>
+    <description>Unified Indian financial regulatory circulars with entity applicability and action triage.</description>
+    <lastBuildDate>2026-12-09T17:36:20Z</lastBuildDate>
     <item>
-      <title>[RBI · General Regulatory] Treasury Bills: Full Auction Result</title>
-      <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156</link>
-      <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156</guid>
-      <description>(Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 184 80 151 (ii) Amount 56,216.500 22,847.000 21,653.000 III. Cut-off price (₹) / Yield 98.4911 96.7912 93.6950 (YTM: 6.1449%) (YTM: 6.6486%) (YTM: 6.7478%) IV. Competitive Bids Accepted (i) Number 26 30 57 (ii) Amount 7,600.000 7,600.000 6,650.000 V. Partial Allo</description>
-      <pubDate>Wed, 09 Dec 2026 14:40:00</pubDate>
-    </item>
-    <item>
-      <title>[RBI · UPI &amp; Payments] Second Meeting of Payments Regulatory Board</title>
-      <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162</link>
-      <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162</guid>
-      <description>The second meeting of the Payments Regulatory Board (PRB) was held today in Mumbai under the Chairmanship of Shri Sanjay Malhotra, Governor. The Board took note of the major policy changes in payment systems, developments in domestic and cross border payments and the measures being explored by RBI to safeguard digital payments and curb frauds. Members of the PRB viz., Shri S. Krishnan, Secretary, </description>
-      <pubDate>Wed, 09 Dec 2026 18:30:00</pubDate>
-    </item>
-    <item>
-      <title>[RBI · Compliance &amp; KYC] Reserve Money and Money Supply for the fortnight ended on November 30, 2026</title>
-      <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64157</link>
-      <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64157</guid>
-      <description>The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on November 30, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1679</description>
-      <pubDate>Wed, 09 Dec 2026 17:05:00</pubDate>
-    </item>
-    <item>
-      <title>[RBI · Banking &amp; NBFC] Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology</title>
+      <title>[RBI · High · Banking &amp; NBFC] Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology</title>
       <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154</guid>
-      <description>The Reserve Bank of India (RBI), through a press release dated May 25, 2026 , announced the constitution of the Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) Committee to assess the opportunities and risks arising from Quantum Technology for the financial sector and to recommend a roadmap for quantum readiness. 2. The Q-SAFE Committee, after extensive deliberations with diverse stakehol</description>
+      <description>Action: Mandatory / Direction | Entities: Banks (SCBs / SFBs) | Owner: Legal &amp; Compliance. The Reserve Bank of India (RBI), through a press release dated May 25, 2026 , announced the constitution of the Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) Committee to assess the opportunities and risks arising from Quantum Technology for the financial sector and to recommend a roadmap for quantum readiness. 2. The Q-SAFE Committee, after extensive deliberations with diverse stakehol</description>
       <pubDate>Wed, 09 Dec 2026 13:00:00</pubDate>
     </item>
     <item>
-      <title>[RBI · General Regulatory] Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series VII due on December 10, 2026</title>
-      <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161</link>
-      <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161</guid>
-      <description>In terms of GOI notification F.No. 4(7)-B(W&amp;M)/2019 dated September 30, 2019 (SGB 2019-20 Series VII - Issue date December 10, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable. Accordingly, the next due date of premature redemption of the above tranche shall be </description>
-      <pubDate>Wed, 09 Dec 2026 17:35:00</pubDate>
-    </item>
-    <item>
-      <title>[RBI · Banking &amp; NBFC] Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The U.P Civil Secretariat Primary Co-operative Bank Ltd., Vidhan Bhawan, Lucknow, U.P – Extension of period</title>
+      <title>[RBI · High · Banking &amp; NBFC] Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The U.P Civil Secretariat Primary Co-operative Bank Ltd., Vidhan Bhawan, Lucknow, U.P – Extension of period</title>
       <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64160</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64160</guid>
-      <description>The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The U.P. Civil Secretariat Primary Co-operative Bank Ltd., Lucknow vide Directive No. LKO.DOS.SED.No.S796/10-12-294/2025-26 dated March 11, 2026, for a period of six months up to close of business on September 11, 2026, which was last extended up to close of business on Decembe</description>
+      <description>Action: Mandatory / Direction | Entities: All Regulated Entities | Owner: Legal &amp; Compliance. The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The U.P. Civil Secretariat Primary Co-operative Bank Ltd., Lucknow vide Directive No. LKO.DOS.SED.No.S796/10-12-294/2025-26 dated March 11, 2026, for a period of six months up to close of business on September 11, 2026, which was last extended up to close of business on Decembe</description>
       <pubDate>Wed, 09 Dec 2026 17:30:00</pubDate>
     </item>
     <item>
-      <title>[RBI · Banking &amp; NBFC] Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad – Extension of Period</title>
+      <title>[RBI · High · Banking &amp; NBFC] Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad – Extension of Period</title>
       <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64153</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64153</guid>
-      <description>The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad, vide Directive No. AMD.DOS.SSM.No.S1057/11-04-083/2025-2026 dated March 11, 2026 for a period of six months up to close of business on September 11, 2026, which was last extended up to close of business on December 11, 2</description>
+      <description>Action: Mandatory / Direction | Entities: All Regulated Entities | Owner: Legal &amp; Compliance. The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad, vide Directive No. AMD.DOS.SSM.No.S1057/11-04-083/2025-2026 dated March 11, 2026 for a period of six months up to close of business on September 11, 2026, which was last extended up to close of business on December 11, 2</description>
       <pubDate>Wed, 09 Dec 2026 12:10:00</pubDate>
     </item>
     <item>
-      <title>[RBI · Banking &amp; NBFC] Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Kanaka Pattana Sahakara Bank Niyamita, Davangere - Extension of Period</title>
+      <title>[RBI · High · Banking &amp; NBFC] Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Kanaka Pattana Sahakara Bank Niyamita, Davangere - Extension of Period</title>
       <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64158</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64158</guid>
-      <description>The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Kanaka Pattana Sahakara Bank Niyamita, Davangere vide Directive No.BLR.DOS.QAG.No.S1362/12-07-248/2025-2026 dated March 11, 2026 for a period of six months up to close of business on September 12, 2026. The Reserve Bank of India is satisfied that in the public interest, it is n</description>
+      <description>Action: Mandatory / Direction | Entities: All Regulated Entities | Owner: Legal &amp; Compliance. The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Kanaka Pattana Sahakara Bank Niyamita, Davangere vide Directive No.BLR.DOS.QAG.No.S1362/12-07-248/2025-2026 dated March 11, 2026 for a period of six months up to close of business on September 12, 2026. The Reserve Bank of India is satisfied that in the public interest, it is n</description>
       <pubDate>Wed, 09 Dec 2026 17:10:00</pubDate>
     </item>
     <item>
-      <title>[RBI · Banking &amp; NBFC] Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Amanath Co-operative Bank Ltd., Bangalore - Extension of Period</title>
+      <title>[RBI · High · Banking &amp; NBFC] Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Amanath Co-operative Bank Ltd., Bangalore - Extension of Period</title>
       <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64159</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64159</guid>
-      <description>The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Amanath Co-operative Bank Ltd., Bangalore vide Directive No. CO.DOS.SED.No.S1931/12-23-001/2024-2025 dated June 12, 2024, for a period of six months up to close of business on December 12, 2024. The Reserve Bank of India is satisfied that in the public interest, it is necessary</description>
+      <description>Action: Mandatory / Direction | Entities: All Regulated Entities | Owner: Legal &amp; Compliance. The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Amanath Co-operative Bank Ltd., Bangalore vide Directive No. CO.DOS.SED.No.S1931/12-23-001/2024-2025 dated June 12, 2024, for a period of six months up to close of business on December 12, 2024. The Reserve Bank of India is satisfied that in the public interest, it is necessary</description>
       <pubDate>Wed, 09 Dec 2026 17:15:00</pubDate>
     </item>
     <item>
-      <title>[RBI · General Regulatory] 91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off</title>
+      <title>[RBI · Low · General Regulatory] Treasury Bills: Full Auction Result</title>
+      <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156</link>
+      <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156</guid>
+      <description>Action: Press Release / Update | Entities: All Regulated Entities | Owner: Finance &amp; Treasury. (Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 184 80 151 (ii) Amount 56,216.500 22,847.000 21,653.000 III. Cut-off price (₹) / Yield 98.4911 96.7912 93.6950 (YTM: 6.1449%) (YTM: 6.6486%) (YTM: 6.7478%) IV. Competitive Bids Accepted (i) Number 26 30 57 (ii) Amount 7,600.000 7,600.000 6,650.000 V. Partial Allo</description>
+      <pubDate>Wed, 09 Dec 2026 14:40:00</pubDate>
+    </item>
+    <item>
+      <title>[RBI · Low · UPI &amp; Payments] Second Meeting of Payments Regulatory Board</title>
+      <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162</link>
+      <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162</guid>
+      <description>Action: Press Release / Update | Entities: Banks (SCBs / SFBs) | Owner: InfoSec &amp; Engineering. The second meeting of the Payments Regulatory Board (PRB) was held today in Mumbai under the Chairmanship of Shri Sanjay Malhotra, Governor. The Board took note of the major policy changes in payment systems, developments in domestic and cross border payments and the measures being explored by RBI to safeguard digital payments and curb frauds. Members of the PRB viz., Shri S. Krishnan, Secretary, </description>
+      <pubDate>Wed, 09 Dec 2026 18:30:00</pubDate>
+    </item>
+    <item>
+      <title>[RBI · Low · Compliance &amp; KYC] Reserve Money and Money Supply for the fortnight ended on November 30, 2026</title>
+      <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64157</link>
+      <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64157</guid>
+      <description>Action: Press Release / Update | Entities: All Regulated Entities | Owner: Legal &amp; Compliance. The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on November 30, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1679</description>
+      <pubDate>Wed, 09 Dec 2026 17:05:00</pubDate>
+    </item>
+    <item>
+      <title>[RBI · Low · General Regulatory] Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series VII due on December 10, 2026</title>
+      <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161</link>
+      <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161</guid>
+      <description>Action: Press Release / Update | Entities: GIFT City / IFSCA Entities | Owner: Legal &amp; Compliance. In terms of GOI notification F.No. 4(7)-B(W&amp;M)/2019 dated September 30, 2019 (SGB 2019-20 Series VII - Issue date December 10, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable. Accordingly, the next due date of premature redemption of the above tranche shall be </description>
+      <pubDate>Wed, 09 Dec 2026 17:35:00</pubDate>
+    </item>
+    <item>
+      <title>[RBI · Low · General Regulatory] 91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off</title>
       <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64155</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64155</guid>
-      <description>T-Bill 91-Day 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.4911 (YTM: 6.1449%) 96.7912 (YTM: 6.6486%) 93.6950 (YTM: 6.7478%) III. Total Face Value Accepted ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1677</description>
+      <description>Action: Press Release / Update | Entities: All Regulated Entities | Owner: Finance &amp; Treasury. T-Bill 91-Day 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.4911 (YTM: 6.1449%) 96.7912 (YTM: 6.6486%) 93.6950 (YTM: 6.7478%) III. Total Face Value Accepted ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1677</description>
       <pubDate>Wed, 09 Dec 2026 13:10:00</pubDate>
     </item>
     <item>
-      <title>[RBI · UPI &amp; Payments] Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026</title>
+      <title>[RBI · High · UPI &amp; Payments] Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026</title>
       <link>https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&amp;Mode=0</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&amp;Mode=0</guid>
-      <description>RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. — In exercise of the powers conferred by clause (a) of sub-section (2) of section 6 and section 47 of the Foreign Exchange Management Act, 1999 (42 of 1999), the Rese</description>
+      <description>Action: Amendment | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: InfoSec &amp; Engineering. RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. — In exercise of the powers conferred by clause (a) of sub-section (2) of section 6 and section 47 of the Foreign Exchange Management Act, 1999 (42 of 1999), the Rese</description>
       <pubDate>Tue, 08 Dec 2026 09:15:00</pubDate>
     </item>
     <item>
-      <title>[RBI · Banking &amp; NBFC] Standing Liquidity Facility for Primary Dealers</title>
+      <title>[RBI · High · Banking &amp; NBFC] Standing Liquidity Facility for Primary Dealers</title>
       <link>https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&amp;Mode=0</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&amp;Mode=0</guid>
-      <description>RBI/2026-27/323 REF.No.MPD.BC.403/07.01.279/2026-27 December 4, 2026 All Primary Dealers, Standing Liquidity Facility for Primary Dealers As announced in the bi-monthly Monetary Policy Statement, 2026-27 , today, it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liquidity Adjustment Facility (LAF) by 50 basis points from 5.50 per cent to 6.00 per</description>
+      <description>Action: Amendment | Entities: Banks (SCBs / SFBs) | Owner: Risk &amp; Credit. RBI/2026-27/323 REF.No.MPD.BC.403/07.01.279/2026-27 December 4, 2026 All Primary Dealers, Standing Liquidity Facility for Primary Dealers As announced in the bi-monthly Monetary Policy Statement, 2026-27 , today, it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liquidity Adjustment Facility (LAF) by 50 basis points from 5.50 per cent to 6.00 per</description>
       <pubDate>Fri, 04 Dec 2026 11:20:00</pubDate>
     </item>
     <item>
-      <title>[RBI · UPI &amp; Payments] Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026</title>
+      <title>[RBI · High · UPI &amp; Payments] Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026</title>
       <link>https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&amp;Mode=0</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&amp;Mode=0</guid>
-      <description>RBI/FMRD/2026-27/481 FMRD.FMD.07/14.01.006/2026-27 December 04, 2026 Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 Table of Contents Introduction Chapter-I: Preliminary A. Short title and Commencement B. Applicability C. Definitions Chapter-II: Investment Channels A. Investment Channels B. General Route for investment in Government Securities C. Fully Accessi</description>
+      <description>Action: Mandatory / Direction | Entities: Banks (SCBs / SFBs), Capital Markets (Brokers / AIF / MF), GIFT City / IFSCA Entities | Owner: InfoSec &amp; Engineering. RBI/FMRD/2026-27/481 FMRD.FMD.07/14.01.006/2026-27 December 04, 2026 Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 Table of Contents Introduction Chapter-I: Preliminary A. Short title and Commencement B. Applicability C. Definitions Chapter-II: Investment Channels A. Investment Channels B. General Route for investment in Government Securities C. Fully Accessi</description>
       <pubDate>Fri, 04 Dec 2026 17:40:00</pubDate>
     </item>
     <item>
-      <title>[RBI · FEMA &amp; Forex] Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026</title>
+      <title>[RBI · High · FEMA &amp; Forex] Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026</title>
       <link>https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&amp;Mode=0</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&amp;Mode=0</guid>
-      <description>RBI/2026-27/325 A.P. (DIR Series) Circular No. 31 December 04, 2026 To, All Authorised Persons Madam/Sir, Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 Please refer to paragraph 3 of the Statement on Developmental and Regulatory Policies announced as part of the Bi-monthly Monetary Policy Statement for 2026-27 dated December 04, 2026 , regarding rationalisati</description>
+      <description>Action: Mandatory / Direction | Entities: Banks (SCBs / SFBs) | Owner: Finance &amp; Treasury. RBI/2026-27/325 A.P. (DIR Series) Circular No. 31 December 04, 2026 To, All Authorised Persons Madam/Sir, Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 Please refer to paragraph 3 of the Statement on Developmental and Regulatory Policies announced as part of the Bi-monthly Monetary Policy Statement for 2026-27 dated December 04, 2026 , regarding rationalisati</description>
       <pubDate>Fri, 04 Dec 2026 17:40:00</pubDate>
     </item>
     <item>
-      <title>[RBI · Banking &amp; NBFC] Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate</title>
+      <title>[RBI · High · Banking &amp; NBFC] Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate</title>
       <link>https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&amp;Mode=0</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&amp;Mode=0</guid>
-      <description>RBI/2026-27/324 DoR.RET.REC.272/12.01.001/2026-27 December 04, 2026 All banks, Madam / Sir, Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy Statement 2026-27 dated December 04, 2026 , the Bank Rate is revised upwards by</description>
+      <description>Action: Mandatory / Direction | Entities: Banks (SCBs / SFBs) | Owner: Risk &amp; Credit. RBI/2026-27/324 DoR.RET.REC.272/12.01.001/2026-27 December 04, 2026 All banks, Madam / Sir, Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy Statement 2026-27 dated December 04, 2026 , the Bank Rate is revised upwards by</description>
       <pubDate>Fri, 04 Dec 2026 15:55:00</pubDate>
     </item>
     <item>
-      <title>[RBI · Banking &amp; NBFC] Liquidity Adjustment Facility- Change in rates</title>
+      <title>[RBI · Low · Banking &amp; NBFC] Liquidity Adjustment Facility- Change in rates</title>
       <link>https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&amp;Mode=0</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&amp;Mode=0</guid>
-      <description>RBI/2026-27/322 FMOD.MAOG.No.155/01.01.001/2026-27 December 04, 2026 All Liquidity Adjustment Facility (LAF) participants Madam/Sir, Liquidity Adjustment Facility- Change in rates As announced in the Monetary Policy Statement dated December 04, 2026 , it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liquidity Adjustment Facility (LAF) by 50 basi</description>
+      <description>Action: Press Release / Update | Entities: Banks (SCBs / SFBs) | Owner: Risk &amp; Credit. RBI/2026-27/322 FMOD.MAOG.No.155/01.01.001/2026-27 December 04, 2026 All Liquidity Adjustment Facility (LAF) participants Madam/Sir, Liquidity Adjustment Facility- Change in rates As announced in the Monetary Policy Statement dated December 04, 2026 , it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liquidity Adjustment Facility (LAF) by 50 basi</description>
       <pubDate>Fri, 04 Dec 2026 11:05:00</pubDate>
     </item>
     <item>
-      <title>[RBI · Compliance &amp; KYC] Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment</title>
+      <title>[RBI · High · Compliance &amp; KYC] Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment</title>
       <link>https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&amp;Mode=0</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&amp;Mode=0</guid>
-      <description>RBI/2026-27/320 A.P. (DIR Series) Circular No. 30 December 03, 2026 To, All Authorised Dealers Madam / Sir, Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment Attention of Authorised Dealers is invited to the Master Direction - Risk Management and Inter-Bank Dealings dated July 05, 2016 , as amended from time to time, and the A.P. (DIR Series) Circular No. 2</description>
+      <description>Action: Mandatory / Direction | Entities: Banks (SCBs / SFBs), GIFT City / IFSCA Entities | Owner: Risk &amp; Credit. RBI/2026-27/320 A.P. (DIR Series) Circular No. 30 December 03, 2026 To, All Authorised Dealers Madam / Sir, Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment Attention of Authorised Dealers is invited to the Master Direction - Risk Management and Inter-Bank Dealings dated July 05, 2016 , as amended from time to time, and the A.P. (DIR Series) Circular No. 2</description>
       <pubDate>Thu, 03 Dec 2026 18:35:00</pubDate>
     </item>
     <item>
-      <title>[RBI · Compliance &amp; KYC] Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026</title>
+      <title>[RBI · High · Compliance &amp; KYC] Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026</title>
       <link>https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&amp;Mode=0</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&amp;Mode=0</guid>
-      <description>RBI/DOR/2026-27/321 December 03, 2026 Please refer to the Reserve Bank of India (Universal Banks – Licensing) Guidelines, 2025 dated November 28, 2025 (hereinafter referred as the ‘Guidelines’). To provide clarity to Small Finance Banks aspiring to become a Universal Bank, the guidelines on ‘Voluntary transition of Small Finance Banks to Universal Banks’ contained in Chapter II of the aforesaid li</description>
+      <description>Action: Mandatory / Direction | Entities: Banks (SCBs / SFBs), Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. RBI/DOR/2026-27/321 December 03, 2026 Please refer to the Reserve Bank of India (Universal Banks – Licensing) Guidelines, 2025 dated November 28, 2025 (hereinafter referred as the ‘Guidelines’). To provide clarity to Small Finance Banks aspiring to become a Universal Bank, the guidelines on ‘Voluntary transition of Small Finance Banks to Universal Banks’ contained in Chapter II of the aforesaid li</description>
       <pubDate>Thu, 03 Dec 2026 18:35:00</pubDate>
     </item>
     <item>
-      <title>[RBI · Banking &amp; NBFC] Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026</title>
+      <title>[RBI · High · Banking &amp; NBFC] Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026</title>
       <link>https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&amp;Mode=0</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&amp;Mode=0</guid>
-      <description>RBI/DOR/2026-27/318 CO.DOR.RAUG.No.269/07-01-000/2026-2027 November 30, 2026 Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 The Reserve Bank of India being satisfied that it is necessary and expedient in the public interest to do so, hereby repeals the Reserve Bank of India (Urban Co-operative Banks – Licensing, Schedu</description>
+      <description>Action: Mandatory / Direction | Entities: Banks (SCBs / SFBs) | Owner: Legal &amp; Compliance. RBI/DOR/2026-27/318 CO.DOR.RAUG.No.269/07-01-000/2026-2027 November 30, 2026 Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 The Reserve Bank of India being satisfied that it is necessary and expedient in the public interest to do so, hereby repeals the Reserve Bank of India (Urban Co-operative Banks – Licensing, Schedu</description>
       <pubDate>Mon, 30 Nov 2026 17:55:00</pubDate>
     </item>
     <item>
-      <title>[RBI · UPI &amp; Payments] Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026</title>
+      <title>[RBI · High · UPI &amp; Payments] Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026</title>
       <link>https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&amp;Mode=0</link>
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&amp;Mode=0</guid>
-      <description>RBI/DOR/2026-27/319 CO.DOR.RAUG.No.270/07-01-000/2026-2027 November 30, 2026 Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 Contents A. Licensing of Urban Co-operative Banks (UCBs) 1. Preamble 2. Eligibility 3. Procedure for Application 4. Procedure for Decisions and Appeal 5. Conditions to be fulfilled by the society B. Cate</description>
+      <description>Action: Mandatory / Direction | Entities: Banks (SCBs / SFBs) | Owner: Risk &amp; Credit. RBI/DOR/2026-27/319 CO.DOR.RAUG.No.270/07-01-000/2026-2027 November 30, 2026 Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 Contents A. Licensing of Urban Co-operative Banks (UCBs) 1. Preamble 2. Eligibility 3. Procedure for Application 4. Procedure for Decisions and Appeal 5. Conditions to be fulfilled by the society B. Cate</description>
       <pubDate>Mon, 30 Nov 2026 17:55:00</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Settlement Order in the matter of Trafiksol ITS Technologies Limited</title>
-      <link>https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html</guid>
-      <description>Settlement Order in the matter of Trafiksol ITS Technologies Limited</description>
-      <pubDate>04 Dec, 2026 +0530</pubDate>
+      <title>[PFRDA · High · Compliance &amp; KYC] Amendment to Circular dated 02.12.2025 regarding KYC requirements for NRI and OCI subscribers to NPS</title>
+      <link>https://www.pfrda.org.in/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Operations &amp; KYC. </description>
+      <pubDate>13-11-2026</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Settlement Order In the matter of PL Capital Markets Private Limited</title>
-      <link>https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html</guid>
-      <description>Settlement Order In the matter of PL Capital Markets Private Limited</description>
-      <pubDate>09 Dec, 2026 +0530</pubDate>
+      <title>[PFRDA · Low · Pension &amp; NPS] Press Release - PFRDA to Observe Children’s Financial Security Week from 12–20 November 2026, Campaign to Promote Early Financial Planning and Awareness of NPS Vatsalya</title>
+      <link>https://www.pfrda.org.in/w/press-release-pfrda-to-observe-children-s-financial-security-week-from-12-20-november-2026-campaign-to-promote-early-financial-planning-and-awareness-of-nps-vatsalya-2</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/w/press-release-pfrda-to-observe-children-s-financial-security-week-from-12-20-november-2026-campaign-to-promote-early-financial-planning-and-awareness-of-nps-vatsalya-2</guid>
+      <description>Action: Press Release / Update | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Operations &amp; KYC. </description>
+      <pubDate>12-11-2026</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] SETTLEMENT ORDER In respect of Summary Settlement Applications In the matter of Karnataka Information Technology Venture Capital Fund</title>
-      <link>https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-karnataka-information-technology-venture-capital-fund_106158.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-karnataka-information-technology-venture-capital-fund_106158.html</guid>
-      <description>SETTLEMENT ORDER In respect of Summary Settlement Applications In the matter of Karnataka Information Technology Venture Capital Fund</description>
-      <pubDate>04 Dec, 2026 +0530</pubDate>
+      <title>[PFRDA · High · Pension &amp; NPS] Amendment to the Circular on the Standardised Framework for Classification and Presentation of Schemes under the NPS</title>
+      <link>https://www.pfrda.org.in/w/amendment-to-the-circular-on-the-standardised-framework-for-classification-and-presentation-of-schemes-under-the-nps</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/w/amendment-to-the-circular-on-the-standardised-framework-for-classification-and-presentation-of-schemes-under-the-nps</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Operations &amp; KYC. </description>
+      <pubDate>02-11-2026</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] SEBI holds interaction with CSR Heads to promote participation in the SSE Framework</title>
+      <title>[PFRDA · High · Pension &amp; NPS] Operationalisation of "UPS Jeewan Setu — Digital Life Certificate (DLC)" facility for pensioners under the Unified Pension Scheme (UPS) — reg.</title>
+      <link>https://www.pfrda.org.in/w/operationalisation-of-ups-jeewan-setu-digital-life-certificate-di-c-facility-for-pensioners-under-the-unified-pension-scheme-ups-reg.</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/w/operationalisation-of-ups-jeewan-setu-digital-life-certificate-di-c-facility-for-pensioners-under-the-unified-pension-scheme-ups-reg.</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: InfoSec &amp; Engineering. </description>
+      <pubDate>30-10-2026</pubDate>
+    </item>
+    <item>
+      <title>[PFRDA · Low · Pension &amp; NPS] PRESS Release - StAR NPS: Taking NPS Distribution Across Every Socioeconomic Stratum</title>
+      <link>https://www.pfrda.org.in/w/press-release-star-nps-taking-nps-distribution-across-every-socioeconomic-stratum</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/w/press-release-star-nps-taking-nps-distribution-across-every-socioeconomic-stratum</guid>
+      <description>Action: Press Release / Update | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Operations &amp; KYC. </description>
+      <pubDate>28-10-2026</pubDate>
+    </item>
+    <item>
+      <title>[PFRDA · High · Pension &amp; NPS] Charge structure applicable to PoPs for All Schemes under NPS and NPS Lite</title>
+      <link>https://www.pfrda.org.in/w/charge-structure-applicable-to-pops-for-all-schemes-under-nps-and-nps-lite-1</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/w/charge-structure-applicable-to-pops-for-all-schemes-under-nps-and-nps-lite-1</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Operations &amp; KYC. </description>
+      <pubDate>26-10-2026</pubDate>
+    </item>
+    <item>
+      <title>[PFRDA · High · Pension &amp; NPS] Clarification regarding applicability of incentive to PoPs for NPS enrolment facilitated through FPOs vide Circular No. PFRDA202523NPS-AGRI01 dated 15th December, 2025 - extension to NPS</title>
+      <link>https://www.pfrda.org.in/w/clarification-regarding-applicability-of-incentive-to-pops-for-nps-enrolment-facilitated-through-fpos-vide-circular-no.-pfrda202523nps-agri01-dated-15th-december-2025-extension-to-nps</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/w/clarification-regarding-applicability-of-incentive-to-pops-for-nps-enrolment-facilitated-through-fpos-vide-circular-no.-pfrda202523nps-agri01-dated-15th-december-2025-extension-to-nps</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Operations &amp; KYC. </description>
+      <pubDate>08-10-2026</pubDate>
+    </item>
+    <item>
+      <title>[PFRDA · Low · Pension &amp; NPS] PRESS Release - PFRDA Sets Up ASCEND Panel to bridge Global Pension Funds with Indian Pension Funds of NPS</title>
+      <link>https://www.pfrda.org.in/w/press-release-pfrda-sets-up-ascend-panel-to-bridge-global-pension-funds-with-indian-pension-funds-of-nps</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/w/press-release-pfrda-sets-up-ascend-panel-to-bridge-global-pension-funds-with-indian-pension-funds-of-nps</guid>
+      <description>Action: Press Release / Update | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Operations &amp; KYC. </description>
+      <pubDate>08-07-2026</pubDate>
+    </item>
+    <item>
+      <title>[PFRDA · High · Pension &amp; NPS] Government Extends Additional NPS Investment Choices to Employees of Central Autonomous Bodies (CABs)</title>
+      <link>https://www.pfrda.org.in/w/government-extends-additional-nps-investment-choices-to-employees-of-central-autonomous-bodies-cabs-</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/w/government-extends-additional-nps-investment-choices-to-employees-of-central-autonomous-bodies-cabs-</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Operations &amp; KYC. </description>
+      <pubDate>07-07-2026</pubDate>
+    </item>
+    <item>
+      <title>[PFRDA · High · Compliance &amp; KYC] PFRDA Launches AI-Powered “PFRDA Pension Sahayak” Portal to Transform Pension Grievance Redressal</title>
+      <link>https://www.pfrda.org.in/w/pfrda-launches-ai-powered-pfrda-pension-sahayak-portal-to-transform-pension-grievance-redressal-1</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/w/pfrda-launches-ai-powered-pfrda-pension-sahayak-portal-to-transform-pension-grievance-redressal-1</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Operations &amp; KYC. </description>
+      <pubDate>22-06-2026</pubDate>
+    </item>
+    <item>
+      <title>[SEBI · High · Capital Markets / SEBI] SEBI holds interaction with CSR Heads to promote participation in the SSE Framework</title>
       <link>https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html</link>
       <guid isPermaLink="true">https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html</guid>
-      <description>SEBI holds interaction with CSR Heads to promote participation in the SSE Framework</description>
+      <description>Action: Mandatory / Direction | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. SEBI holds interaction with CSR Heads to promote participation in the SSE Framework</description>
       <pubDate>08 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert</title>
-      <link>https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html</guid>
-      <description>SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert</description>
-      <pubDate>08 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · Capital Markets / SEBI] SEBI Order for Compliance - Notice of Attachment of Demat Account and Mutual Fund Folios for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-demat-account-and-mutual-fund-folios-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106110.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-demat-account-and-mutual-fund-folios-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106110.html</guid>
-      <description>SEBI Order for Compliance - Notice of Attachment of Demat Account and Mutual Fund Folios for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.</description>
-      <pubDate>03 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · Banking &amp; NBFC] SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106108.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106108.html</guid>
-      <description>SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.</description>
-      <pubDate>03 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · FEMA &amp; Forex] Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-9322-of-2026-drawn-against-first-overseas-capital-limited-pan-aaacl4737a-in-the-matter-of-veerkrupa-jewellers-limited-_106121.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-9322-of-2026-drawn-against-first-overseas-capital-limited-pan-aaacl4737a-in-the-matter-of-veerkrupa-jewellers-limited-_106121.html</guid>
-      <description>Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited.</description>
-      <pubDate>07 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · Capital Markets / SEBI] Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106112.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106112.html</guid>
-      <description>Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.</description>
-      <pubDate>07 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · Capital Markets / SEBI] Notice of Demand under Recovery Certificate number 9333 of 2026 dated December 08, 2026, issued to Madhukar Dubey its proprietorship firm viz Alliance Traders N V Sales Corporation A One Furniture Magnum Industrial (PAN: AIJPD7329J) [Defaulter] in the matter of IPO of Channel Nine Entertainment Ltd: under Recovery Certificate No. 9333 of 2026.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html</guid>
-      <description>Notice of Demand under Recovery Certificate number 9333 of 2026 dated December 08, 2026, issued to Madhukar Dubey its proprietorship firm viz Alliance Traders N V Sales Corporation A One Furniture Magnum Industrial (PAN: AIJPD7329J) [Defaulter] in the matter of IPO of Channel Nine Entertainment Ltd: under Recovery Certificate No. 9333 of 2026.</description>
-      <pubDate>08 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · Capital Markets / SEBI] Notice of Demand issued under RC No. 9330 of 2026 drawn against Tirumala Lakshmi Venkata Ramesh (PAN – ADMPT9962D) in the matter of Shares Bazaar Pvt Ltd.- Research Analyst</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html</guid>
-      <description>Notice of Demand issued under RC No. 9330 of 2026 drawn against Tirumala Lakshmi Venkata Ramesh (PAN – ADMPT9962D) in the matter of Shares Bazaar Pvt Ltd.- Research Analyst</description>
-      <pubDate>04 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · Capital Markets / SEBI] Notice of Demand dated December 03, 2026 issued under RC No. 9329 of 2026 drawn against Saket Jalan (PAN: ABSPJ5836A) in the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html</guid>
-      <description>Notice of Demand dated December 03, 2026 issued under RC No. 9329 of 2026 drawn against Saket Jalan (PAN: ABSPJ5836A) in the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan</description>
-      <pubDate>03 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · Capital Markets / SEBI] Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. &amp; Anr. (Special Case 1376/2026)</title>
-      <link>https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html</guid>
-      <description>Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. &amp; Anr. (Special Case 1376/2026)</description>
-      <pubDate>04 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · FEMA &amp; Forex] General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-certificate-_106119.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-certificate-_106119.html</guid>
-      <description>General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026.</description>
-      <pubDate>07 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · FEMA &amp; Forex] General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of Superior Finlease Ltd.: under Recovery Certificate No. 9278 of 2026.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-superior-finlease-ltd-under-recovery-certificate-no-9278-of-2026-_106117.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-superior-finlease-ltd-under-recovery-certificate-no-9278-of-2026-_106117.html</guid>
-      <description>General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of Superior Finlease Ltd.: under Recovery Certificate No. 9278 of 2026.</description>
-      <pubDate>07 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · FEMA &amp; Forex] General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html</guid>
-      <description>General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.</description>
-      <pubDate>07 Dec, 2026 +0530</pubDate>
-    </item>
-    <item>
-      <title>[SEBI · Capital Markets / SEBI] Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.</title>
+      <title>[SEBI · High · Capital Markets / SEBI] Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.</title>
       <link>https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf</link>
       <guid isPermaLink="true">https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf</guid>
-      <description>Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.</description>
+      <description>Action: Amendment | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.</description>
       <pubDate>09 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Exemption Order in the matter of Centum Electronics Limited</title>
-      <link>https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf</guid>
-      <description>Exemption Order in the matter of Centum Electronics Limited</description>
-      <pubDate>03 Dec, 2026 +0530</pubDate>
+      <title>[PFRDA · High · Pension &amp; NPS] Pre-bid Query Response: REQUEST FOR...</title>
+      <link>https://www.pfrda.org.in/en/web/pfrda/w/pre-bid-query-response-request-for-proposal-for-appointment-of-public-relations-pr-and-social-media-agency-dated-16-oct-2026</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/en/web/pfrda/w/pre-bid-query-response-request-for-proposal-for-appointment-of-public-relations-pr-and-social-media-agency-dated-16-oct-2026</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Legal &amp; Compliance. </description>
+      <pubDate>unknown</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited</title>
-      <link>https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html</guid>
-      <description>Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited</description>
-      <pubDate>07 Dec, 2026 +0530</pubDate>
+      <title>[PFRDA · High · Pension &amp; NPS] Pension Bulletin August 2026</title>
+      <link>https://www.pfrda.org.in/en/web/pfrda/w/pension-bulletin-august-2026</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/en/web/pfrda/w/pension-bulletin-august-2026</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Legal &amp; Compliance. </description>
+      <pubDate>unknown</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)</title>
-      <link>https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html</guid>
-      <description>Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)</description>
+      <title>[PFRDA · High · Pension &amp; NPS] Operationalisation of "UPS Jeewan Setu...</title>
+      <link>https://www.pfrda.org.in/en/web/pfrda/w/operationalisation-of-ups-jeewan-setu-digital-life-certificate-di-c-facility-for-pensioners-under-the-unified-pension-scheme-ups-reg.</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/en/web/pfrda/w/operationalisation-of-ups-jeewan-setu-digital-life-certificate-di-c-facility-for-pensioners-under-the-unified-pension-scheme-ups-reg.</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Legal &amp; Compliance. </description>
+      <pubDate>unknown</pubDate>
+    </item>
+    <item>
+      <title>[PFRDA · High · Pension &amp; NPS] Consolidated Pre Bid queries and...</title>
+      <link>https://www.pfrda.org.in/en/web/pfrda/w/consolidated-pre-bid-queries-and-responses-on-limited-tender-enquiry-on-creative-content-development-language-adaptation-and-social-media-management-services-for-promotion-of-tatkal-npsnps-sanchay</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/en/web/pfrda/w/consolidated-pre-bid-queries-and-responses-on-limited-tender-enquiry-on-creative-content-development-language-adaptation-and-social-media-management-services-for-promotion-of-tatkal-npsnps-sanchay</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Legal &amp; Compliance. </description>
+      <pubDate>unknown</pubDate>
+    </item>
+    <item>
+      <title>[PFRDA · High · Pension &amp; NPS] Charge structure applicable to PoPs...</title>
+      <link>https://www.pfrda.org.in/en/web/pfrda/w/charge-structure-applicable-to-pops-for-all-schemes-under-nps-and-nps-lite-1</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/en/web/pfrda/w/charge-structure-applicable-to-pops-for-all-schemes-under-nps-and-nps-lite-1</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Legal &amp; Compliance. </description>
+      <pubDate>unknown</pubDate>
+    </item>
+    <item>
+      <title>[PFRDA · High · Pension &amp; NPS] Amendment to the Circular on...</title>
+      <link>https://www.pfrda.org.in/en/web/pfrda/w/amendment-to-the-circular-on-the-standardised-framework-for-classification-and-presentation-of-schemes-under-the-nps</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/en/web/pfrda/w/amendment-to-the-circular-on-the-standardised-framework-for-classification-and-presentation-of-schemes-under-the-nps</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Legal &amp; Compliance. </description>
+      <pubDate>unknown</pubDate>
+    </item>
+    <item>
+      <title>[PFRDA · High · Pension &amp; NPS] Amendment to Circular dated 02.12.2025...</title>
+      <link>https://www.pfrda.org.in/en/web/pfrda/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps</link>
+      <guid isPermaLink="true">https://www.pfrda.org.in/en/web/pfrda/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps</guid>
+      <description>Action: Mandatory / Direction | Entities: Pension &amp; NPS (PoPs / CRAs) | Owner: Legal &amp; Compliance. </description>
+      <pubDate>unknown</pubDate>
+    </item>
+    <item>
+      <title>[IFSCA · High · FEMA &amp; Forex] Guidelines on critical issues to be discussed during the meetings of Public Interest Directors of the Market Infrastructure Institutions</title>
+      <link>https://ifsca.gov.in/Legal/Index?MId=5Wq%20cbnMLQo=</link>
+      <guid isPermaLink="true">https://ifsca.gov.in/Legal/Index?MId=5Wq%20cbnMLQo=</guid>
+      <description>Action: Mandatory / Direction | Entities: GIFT City / IFSCA Entities | Owner: Legal &amp; Compliance. </description>
+      <pubDate>unknown</pubDate>
+    </item>
+    <item>
+      <title>[IFSCA · High · Capital Markets / SEBI] Amendment to the "Master Circular for recognised Stock Exchanges and recognised Clearing Corporations"</title>
+      <link>https://ifsca.gov.in/Legal/Index?MId=7mer%201NZ3CQ=</link>
+      <guid isPermaLink="true">https://ifsca.gov.in/Legal/Index?MId=7mer%201NZ3CQ=</guid>
+      <description>Action: Mandatory / Direction | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. </description>
+      <pubDate>unknown</pubDate>
+    </item>
+    <item>
+      <title>[IFSCA · High · Compliance &amp; KYC] Adherence to advisories and vulnerability notes issued by the Indian Computer Emergency Response Team (CERT-In)</title>
+      <link>https://ifsca.gov.in/Legal/Index?MId=DFLOIsPqR10=</link>
+      <guid isPermaLink="true">https://ifsca.gov.in/Legal/Index?MId=DFLOIsPqR10=</guid>
+      <description>Action: Mandatory / Direction | Entities: GIFT City / IFSCA Entities | Owner: InfoSec &amp; Engineering. </description>
+      <pubDate>unknown</pubDate>
+    </item>
+    <item>
+      <title>[IFSCA · High · Compliance &amp; KYC] AML, CFT and KYC Compliance</title>
+      <link>https://ifsca.gov.in/Legal/Index/TCce8MyOmco=</link>
+      <guid isPermaLink="true">https://ifsca.gov.in/Legal/Index/TCce8MyOmco=</guid>
+      <description>Action: Mandatory / Direction | Entities: GIFT City / IFSCA Entities | Owner: Operations &amp; KYC. </description>
+      <pubDate>unknown</pubDate>
+    </item>
+    <item>
+      <title>[SEBI · Low · Capital Markets / SEBI] Settlement Order in the matter of Trafiksol ITS Technologies Limited</title>
+      <link>https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. Settlement Order in the matter of Trafiksol ITS Technologies Limited</description>
       <pubDate>04 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Completion of Recovery Certificate No. 8963 of 2025 dated December 01, 2025 issued to Nitin Kumar Garg [Defaulter] (PAN: AIXPG1991K) in the matter of suspected insider trading activity of certain entities in the scrip of M/s Nucleus Software Exports Limited.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-8963-of-2025-dated-december-01-2025-issued-to-nitin-kumar-garg-defaulter-pan-aixpg1991k-in-the-matter-of-suspected-insider-trading-activity-of-certain-enti-_106145.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-8963-of-2025-dated-december-01-2025-issued-to-nitin-kumar-garg-defaulter-pan-aixpg1991k-in-the-matter-of-suspected-insider-trading-activity-of-certain-enti-_106145.html</guid>
-      <description>Completion of Recovery Certificate No. 8963 of 2025 dated December 01, 2025 issued to Nitin Kumar Garg [Defaulter] (PAN: AIXPG1991K) in the matter of suspected insider trading activity of certain entities in the scrip of M/s Nucleus Software Exports Limited.</description>
+      <title>[SEBI · Low · Capital Markets / SEBI] Settlement Order In the matter of PL Capital Markets Private Limited</title>
+      <link>https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. Settlement Order In the matter of PL Capital Markets Private Limited</description>
+      <pubDate>09 Dec, 2026 +0530</pubDate>
+    </item>
+    <item>
+      <title>[SEBI · Low · Capital Markets / SEBI] SETTLEMENT ORDER In respect of Summary Settlement Applications In the matter of Karnataka Information Technology Venture Capital Fund</title>
+      <link>https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-karnataka-information-technology-venture-capital-fund_106158.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-karnataka-information-technology-venture-capital-fund_106158.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. SETTLEMENT ORDER In respect of Summary Settlement Applications In the matter of Karnataka Information Technology Venture Capital Fund</description>
+      <pubDate>04 Dec, 2026 +0530</pubDate>
+    </item>
+    <item>
+      <title>[SEBI · Low · Capital Markets / SEBI] SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert</title>
+      <link>https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert</description>
       <pubDate>08 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-of-completion-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106106.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-of-completion-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106106.html</guid>
-      <description>Certificate of Completion issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.</description>
+      <title>[SEBI · Low · Capital Markets / SEBI] SEBI Order for Compliance - Notice of Attachment of Demat Account and Mutual Fund Folios for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.</title>
+      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-demat-account-and-mutual-fund-folios-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106110.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-demat-account-and-mutual-fund-folios-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106110.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. SEBI Order for Compliance - Notice of Attachment of Demat Account and Mutual Fund Folios for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.</description>
+      <pubDate>03 Dec, 2026 +0530</pubDate>
+    </item>
+    <item>
+      <title>[SEBI · Low · Banking &amp; NBFC] SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.</title>
+      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106108.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106108.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.</description>
+      <pubDate>03 Dec, 2026 +0530</pubDate>
+    </item>
+    <item>
+      <title>[SEBI · Low · FEMA &amp; Forex] Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited.</title>
+      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-9322-of-2026-drawn-against-first-overseas-capital-limited-pan-aaacl4737a-in-the-matter-of-veerkrupa-jewellers-limited-_106121.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-9322-of-2026-drawn-against-first-overseas-capital-limited-pan-aaacl4737a-in-the-matter-of-veerkrupa-jewellers-limited-_106121.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. Release Order dated December 07, 2026 issued under RC No. 9322 of 2026 drawn against First Overseas Capital Limited (PAN: AAACL4737A) in the matter of Veerkrupa Jewellers Limited.</description>
       <pubDate>07 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share &amp; Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share &amp; Stock Broking Services Ltd.</title>
-      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html</guid>
-      <description>Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share &amp; Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share &amp; Stock Broking Services Ltd.</description>
+      <title>[SEBI · Low · Capital Markets / SEBI] Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.</title>
+      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106112.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106112.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: InfoSec &amp; Engineering. Release Order dated December 07, 2026 issued under RC No. 4382 of 2021 drawn against Ankit Yarns Limited in the matter of Failure to obtain SCORES authentication and redress investor grievances.</description>
       <pubDate>07 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Appeal No. 7176 of 2026 filed by Amit Jain</title>
-      <link>https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf</guid>
-      <description>Appeal No. 7176 of 2026 filed by Amit Jain</description>
-      <pubDate>09 Dec, 2026 +0530</pubDate>
+      <title>[SEBI · Low · Capital Markets / SEBI] Notice of Demand under Recovery Certificate number 9333 of 2026 dated December 08, 2026, issued to Madhukar Dubey its proprietorship firm viz Alliance Traders N V Sales Corporation A One Furniture Magnum Industrial (PAN: AIJPD7329J) [Defaulter] in the matter of IPO of Channel Nine Entertainment Ltd: under Recovery Certificate No. 9333 of 2026.</title>
+      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. Notice of Demand under Recovery Certificate number 9333 of 2026 dated December 08, 2026, issued to Madhukar Dubey its proprietorship firm viz Alliance Traders N V Sales Corporation A One Furniture Magnum Industrial (PAN: AIJPD7329J) [Defaulter] in the matter of IPO of Channel Nine Entertainment Ltd: under Recovery Certificate No. 9333 of 2026.</description>
+      <pubDate>08 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Appeal No. 7175 of 2026 filed by Narendran K</title>
-      <link>https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207175%20of%202026_p.pdf</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207175%20of%202026_p.pdf</guid>
-      <description>Appeal No. 7175 of 2026 filed by Narendran K</description>
+      <title>[SEBI · Low · Capital Markets / SEBI] Notice of Demand issued under RC No. 9330 of 2026 drawn against Tirumala Lakshmi Venkata Ramesh (PAN – ADMPT9962D) in the matter of Shares Bazaar Pvt Ltd.- Research Analyst</title>
+      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. Notice of Demand issued under RC No. 9330 of 2026 drawn against Tirumala Lakshmi Venkata Ramesh (PAN – ADMPT9962D) in the matter of Shares Bazaar Pvt Ltd.- Research Analyst</description>
       <pubDate>04 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Appeal No. 7174 of 2026 filed by Jyoti Purbey</title>
-      <link>https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/order%20Appeal%20No.%207174%20of%202026_p.pdf</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/order%20Appeal%20No.%207174%20of%202026_p.pdf</guid>
-      <description>Appeal No. 7174 of 2026 filed by Jyoti Purbey</description>
+      <title>[SEBI · Low · Capital Markets / SEBI] Notice of Demand dated December 03, 2026 issued under RC No. 9329 of 2026 drawn against Saket Jalan (PAN: ABSPJ5836A) in the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan</title>
+      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. Notice of Demand dated December 03, 2026 issued under RC No. 9329 of 2026 drawn against Saket Jalan (PAN: ABSPJ5836A) in the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan</description>
+      <pubDate>03 Dec, 2026 +0530</pubDate>
+    </item>
+    <item>
+      <title>[SEBI · Low · Capital Markets / SEBI] Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. &amp; Anr. (Special Case 1376/2026)</title>
+      <link>https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. &amp; Anr. (Special Case 1376/2026)</description>
       <pubDate>04 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Appeal No. 7173 of 2026 filed by Amit Jain</title>
-      <link>https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf</guid>
-      <description>Appeal No. 7173 of 2026 filed by Amit Jain</description>
-      <pubDate>04 Dec, 2026 +0530</pubDate>
+      <title>[SEBI · Low · FEMA &amp; Forex] General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026.</title>
+      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-certificate-_106119.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-certificate-_106119.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Finance &amp; Treasury. General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9302 of 2026.</description>
+      <pubDate>07 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Appeal No. 7172 of 2026 filed by Chander Mohan Mehra</title>
-      <link>https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207172%20of%202026_p.pdf</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207172%20of%202026_p.pdf</guid>
-      <description>Appeal No. 7172 of 2026 filed by Chander Mohan Mehra</description>
-      <pubDate>04 Dec, 2026 +0530</pubDate>
+      <title>[SEBI · Low · FEMA &amp; Forex] General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of Superior Finlease Ltd.: under Recovery Certificate No. 9278 of 2026.</title>
+      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-superior-finlease-ltd-under-recovery-certificate-no-9278-of-2026-_106117.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-superior-finlease-ltd-under-recovery-certificate-no-9278-of-2026-_106117.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Finance &amp; Treasury. General Remittance Advice against: Arvind Shukla [Defaulter] PAN: ISZPS7481G in the matter of Superior Finlease Ltd.: under Recovery Certificate No. 9278 of 2026.</description>
+      <pubDate>07 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Appeal No. 7171 of 2026 filed by Varun Chikhale</title>
-      <link>https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207171%20of%202026_p.pdf</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207171%20of%202026_p.pdf</guid>
-      <description>Appeal No. 7171 of 2026 filed by Varun Chikhale</description>
-      <pubDate>04 Dec, 2026 +0530</pubDate>
+      <title>[SEBI · Low · FEMA &amp; Forex] General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.</title>
+      <link>https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Finance &amp; Treasury. General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.</description>
+      <pubDate>07 Dec, 2026 +0530</pubDate>
     </item>
     <item>
-      <title>[SEBI · Capital Markets / SEBI] Adjudication order in the matter of trading activities of Jatesh Jain suspected to be front running the trades of Big Client</title>
-      <link>https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-trading-activities-of-jatesh-jain-suspected-to-be-front-running-the-trades-of-big-client_106114.html</link>
-      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-trading-activities-of-jatesh-jain-suspected-to-be-front-running-the-trades-of-big-client_106114.html</guid>
-      <description>Adjudication order in the matter of trading activities of Jatesh Jain suspected to be front running the trades of Big Client</description>
+      <title>[SEBI · Low · Capital Markets / SEBI] Exemption Order in the matter of Centum Electronics Limited</title>
+      <link>https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf</guid>
+      <description>Action: Press Release / Update | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. Exemption Order in the matter of Centum Electronics Limited</description>
+      <pubDate>03 Dec, 2026 +0530</pubDate>
+    </item>
+    <item>
+      <title>[SEBI · Medium · Capital Markets / SEBI] Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited</title>
+      <link>https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html</link>
+      <guid isPermaLink="true">https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html</guid>
+      <description>Action: Enforcement / Penalty | Entities: Capital Markets (Brokers / AIF / MF) | Owner: Legal &amp; Compliance. Ex-Parte Interim Order-cum-Show Cause Notice in the matter of Spice Islands Industries Limited</description>
       <pubDate>07 Dec, 2026 +0530</pubDate>
     </item>
   </channel>

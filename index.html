@@ -3,17 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>India FinTech Compliance Radar — Live RBI &amp; SEBI Circulars</title>
+  <title>India FinTech Compliance Radar — Multi-Regulator Triage Workbench</title>
   <style>
     :root {
-      --bg: #0b1120;
+      --bg: #090e1a;
       --card: #111827;
+      --card-2: #0f172a;
       --border: #1f2937;
       --text: #f3f4f6;
       --muted: #9ca3af;
       --accent: #a78bfa;
       --rbi: #38bdf8;
       --sebi: #34d399;
+      --pfrda: #fbbf24;
+      --ifsca: #f472b6;
+      --high: #ef4444;
+      --med: #f59e0b;
+      --low: #60a5fa;
     }
     * { box-sizing: border-box; }
     body {
@@ -23,125 +29,414 @@
       color: var(--text);
       line-height: 1.5;
     }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px 56px; }
-    header h1 { margin: 0 0 6px; font-size: 1.8rem; }
-    header p { margin: 0; color: var(--muted); }
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 24px 16px 64px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; margin-bottom: 18px; }
+    header h1 { margin: 0 0 4px; font-size: 1.75rem; }
+    header p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .top-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn {
+      background: var(--accent);
+      color: #090e1a;
+      border: none;
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-ghost {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .kpi .num { font-size: 1.55rem; font-weight: 700; line-height: 1.2; }
+    .kpi .lbl { font-size: 0.8rem; color: var(--muted); margin-top: 3px; }
+    .portals {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      font-size: 0.85rem;
+    }
+    .portals a { color: var(--rbi); text-decoration: none; }
+    .portals a:hover { text-decoration: underline; }
     .controls {
       display: grid;
-      grid-template-columns: 1fr auto auto auto auto;
+      grid-template-columns: 1.4fr repeat(4, 1fr);
       gap: 10px;
-      margin: 20px 0;
+      margin-bottom: 14px;
     }
-    @media (max-width: 820px) {
-      .controls { grid-template-columns: 1fr; }
-    }
-    input, select {
+    @media (max-width: 960px) { .controls { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .controls { grid-template-columns: 1fr; } }
+    input, select, textarea {
       background: var(--card);
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 10px 12px;
-      font-size: 0.95rem;
+      padding: 9px 11px;
+      font-size: 0.9rem;
+      font-family: inherit;
     }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
     .list { display: flex; flex-direction: column; gap: 12px; }
     .item {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 16px;
+      display: grid;
+      grid-template-columns: 1fr 220px;
+      gap: 14px;
+      align-items: start;
     }
-    .badges { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 6px; }
+    @media (max-width: 780px) { .item { grid-template-columns: 1fr; } }
+    .badges { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin-bottom: 8px; }
     .pill {
       padding: 2px 9px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 600;
     }
     .pill-rbi { background: rgba(56,189,248,0.18); color: var(--rbi); }
     .pill-sebi { background: rgba(52,211,153,0.18); color: var(--sebi); }
-    .pill-cat { background: rgba(167,139,250,0.16); color: var(--accent); }
-    .meta { color: var(--muted); font-size: 0.88rem; }
-    .title { font-size: 1.03rem; font-weight: 600; margin: 4px 0; display: block; color: var(--text); }
+    .pill-pfrda { background: rgba(251,191,36,0.18); color: var(--pfrda); }
+    .pill-ifsca { background: rgba(244,114,182,0.18); color: var(--ifsca); }
+    .pill-high { background: rgba(239,68,68,0.18); color: var(--high); }
+    .pill-med  { background: rgba(245,158,11,0.18); color: var(--med); }
+    .pill-low  { background: rgba(96,165,250,0.18); color: var(--low); }
+    .pill-cat  { background: rgba(167,139,250,0.16); color: var(--accent); }
+    .title { font-size: 1.03rem; font-weight: 600; color: var(--text); text-decoration: none; display: inline-block; margin-bottom: 6px; }
+    .title:hover { color: var(--accent); text-decoration: underline; }
+    .meta { color: var(--muted); font-size: 0.85rem; }
+    .grid-meta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; font-size: 0.83rem; color: var(--muted); }
+    .grid-meta strong { color: var(--text); font-weight: 600; }
+    .triage-box { display: flex; flex-direction: column; gap: 8px; }
+    .triage-box select { width: 100%; font-size: 0.84rem; }
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.72);
+      display: none; align-items: center; justify-content: center; padding: 16px; z-index: 50;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      max-width: 680px; width: 100%; padding: 20px; max-height: 90vh; overflow-y: auto;
+    }
+    .modal h2 { margin: 0 0 8px; font-size: 1.2rem; }
+    .modal textarea { width: 100%; min-height: 84px; margin-top: 8px; }
+    .check-row { display: block; margin: 6px 0; font-size: 0.88rem; cursor: pointer; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <h1>India FinTech Compliance Radar</h1>
-      <p>Live official RBI &amp; SEBI circulars, notifications, and press releases categorized for FinTech, NBFC, and Payments teams.</p>
+      <div>
+        <h1>India FinTech Compliance Radar</h1>
+        <p>Multi-regulator compliance workbench across <strong>RBI, SEBI, PFRDA &amp; IFSCA</strong> — with entity applicability, action owner routing, and audit triage.</p>
+      </div>
+      <div class="top-actions">
+        <button id="exportAuditBtn" class="btn" type="button">Export Audit CSV</button>
+        <a class="btn btn-ghost" href="./compliance_circulars.csv" download>Raw CSV</a>
+        <a class="btn btn-ghost" href="./feed.xml">RSS Feed</a>
+      </div>
     </header>
 
+    <div class="kpis">
+      <div class="kpi"><div class="num" id="kpiTotal">—</div><div class="lbl">Synced Circulars</div></div>
+      <div class="kpi"><div class="num" id="kpiHigh">—</div><div class="lbl">High Impact / Mandatory</div></div>
+      <div class="kpi"><div class="num" id="kpiUnreviewed">—</div><div class="lbl">Pending Review (Unreviewed)</div></div>
+      <div class="kpi"><div class="num" id="kpiAction">—</div><div class="lbl">Applicable — Action Needed</div></div>
+      <div class="kpi"><div class="num" id="kpiHealth">—</div><div class="lbl">Healthy Official Feeds</div></div>
+    </div>
+
+    <div class="portals">
+      <strong>Direct Regulatory Desks:</strong>
+      <a href="https://www.rbi.org.in/Scripts/bs_viewcontent.aspx" target="_blank" rel="noopener">RBI Master Directions ↗</a>
+      <a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0" target="_blank" rel="noopener">SEBI Circulars ↗</a>
+      <a href="https://www.pfrda.org.in/" target="_blank" rel="noopener">PFRDA ↗</a>
+      <a href="https://ifsca.gov.in/" target="_blank" rel="noopener">IFSCA (GIFT City) ↗</a>
+      <a href="https://irdai.gov.in/web/guest/circulars" target="_blank" rel="noopener">IRDAI Circulars ↗</a>
+      <a href="https://www.npci.org.in/what-we-do/upi/circulars" target="_blank" rel="noopener">NPCI UPI Circulars ↗</a>
+      <a href="https://fiuindia.gov.in/files/AML_Legislation/notification.html" target="_blank" rel="noopener">FIU-IND (PMLA) ↗</a>
+      <a href="https://www.cert-in.org.in/" target="_blank" rel="noopener">CERT-In Advisories ↗</a>
+    </div>
+
     <div class="controls">
-      <input id="q" type="search" placeholder="Search circulars (e.g. UPI, KYC, NBFC, FEMA, AIF)..." />
+      <input id="q" type="search" placeholder="Search title, entity (NBFC, PA-PG, AIF), owner, or deadline..." />
       <select id="regFilter">
         <option value="">All Regulators</option>
         <option value="RBI">RBI</option>
         <option value="SEBI">SEBI</option>
+        <option value="PFRDA">PFRDA</option>
+        <option value="IFSCA">IFSCA</option>
       </select>
-      <select id="catFilter"><option value="">All Categories</option></select>
-      <a href="./compliance_circulars.csv" download style="align-self:center;">CSV</a>
-      <a href="./feed.xml" style="align-self:center;">RSS</a>
+      <select id="entityFilter"><option value="">All Entity Licenses</option></select>
+      <select id="actionFilter"><option value="">All Action Types</option></select>
+      <select id="statusFilter">
+        <option value="">All Review Statuses</option>
+        <option value="Unreviewed">Unreviewed</option>
+        <option value="Under Review">Under Review</option>
+        <option value="Applicable — Action Needed">Applicable — Action Needed</option>
+        <option value="Compliant / Closed">Compliant / Closed</option>
+        <option value="Not Applicable">Not Applicable</option>
+      </select>
     </div>
 
-    <div id="status" class="meta" style="margin-bottom:12px;">Loading official circulars...</div>
+    <div id="status" class="meta" style="margin-bottom:12px;">Loading official regulatory feeds...</div>
     <div id="list" class="list"></div>
   </div>
 
+  <div id="briefModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div style="display:flex; justify-content:space-between; align-items:start; gap:10px;">
+        <h2 id="mTitle">Circular Brief</h2>
+        <button id="mClose" class="btn btn-ghost" type="button">Close</button>
+      </div>
+      <div id="mMeta" class="meta" style="margin-bottom:10px;"></div>
+      <p id="mSummary" style="font-size:0.92rem;"></p>
+      <div class="meta" style="margin-bottom:10px;">
+        <strong>Applicable Entities:</strong> <span id="mEntities"></span><br />
+        <strong>Suggested Team Owner:</strong> <span id="mOwner"></span><br />
+        <strong>Effective / Deadline Cue:</strong> <span id="mDeadline"></span>
+      </div>
+      <div style="margin:12px 0;">
+        <strong>Compliance Officer Triage Checklist</strong>
+        <label class="check-row"><input type="checkbox" class="triage-chk" data-idx="0" /> Applicability confirmed against active licenses &amp; product flows</label>
+        <label class="check-row"><input type="checkbox" class="triage-chk" data-idx="1" /> Gap analysis completed with Product / Engineering / Risk</label>
+        <label class="check-row"><input type="checkbox" class="triage-chk" data-idx="2" /> Policy / SOP / API changes scheduled before deadline</label>
+        <label class="check-row"><input type="checkbox" class="triage-chk" data-idx="3" /> Audit evidence &amp; sign-off archived for inspection</label>
+      </div>
+      <div>
+        <strong>Workflow Status &amp; Internal Audit Note (saved in your browser)</strong>
+        <select id="mStatus" style="width:100%; margin-top:6px;">
+          <option value="Unreviewed">Unreviewed</option>
+          <option value="Under Review">Under Review</option>
+          <option value="Applicable — Action Needed">Applicable — Action Needed</option>
+          <option value="Compliant / Closed">Compliant / Closed</option>
+          <option value="Not Applicable">Not Applicable</option>
+        </select>
+        <textarea id="mNote" placeholder="Add internal impact note, Jira/ticket ID, or exemption rationale..."></textarea>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
+        <a id="mLink" class="btn" href="#" target="_blank" rel="noopener">Open Official Circular ↗</a>
+        <button id="mSave" class="btn btn-ghost" type="button">Save Triage</button>
+      </div>
+    </div>
+  </div>
+
   <script>
+    const STORAGE_KEY = "fintech_compliance_triage_v1";
     let allItems = [];
+    let currentFiltered = [];
+    let activeLink = "";
+
+    function loadTriageMap() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+      catch { return {}; }
+    }
+
+    function saveTriageEntry(link, patch) {
+      const map = loadTriageMap();
+      map[link] = { ...(map[link] || {}), ...patch, updatedAt: new Date().toISOString() };
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+    }
+
+    function getStatus(link, map) {
+      return (map[link] && map[link].status) || "Unreviewed";
+    }
+
+    function regClass(reg) {
+      return { RBI: "pill-rbi", SEBI: "pill-sebi", PFRDA: "pill-pfrda", IFSCA: "pill-ifsca" }[reg] || "pill-rbi";
+    }
+
+    function impactClass(lvl) {
+      return { High: "pill-high", Medium: "pill-med", Low: "pill-low" }[lvl] || "pill-low";
+    }
+
+    function updateKPIs(health) {
+      const map = loadTriageMap();
+      document.getElementById("kpiTotal").textContent = allItems.length;
+      document.getElementById("kpiHigh").textContent = allItems.filter(x => x.impact_level === "High").length;
+      document.getElementById("kpiUnreviewed").textContent = allItems.filter(x => getStatus(x.link, map) === "Unreviewed").length;
+      document.getElementById("kpiAction").textContent = allItems.filter(x => getStatus(x.link, map) === "Applicable — Action Needed").length;
+      const ok = (health || []).filter(h => h.status === "ok").length;
+      document.getElementById("kpiHealth").textContent = `${ok}/${(health || []).length}`;
+    }
 
     function render() {
       const q = document.getElementById("q").value.trim().toLowerCase();
       const reg = document.getElementById("regFilter").value;
-      const cat = document.getElementById("catFilter").value;
+      const ent = document.getElementById("entityFilter").value;
+      const act = document.getElementById("actionFilter").value;
+      const st = document.getElementById("statusFilter").value;
+      const map = loadTriageMap();
 
-      const filtered = allItems.filter(item => {
+      currentFiltered = allItems.filter(item => {
         if (reg && item.regulator !== reg) return false;
-        if (cat && item.category !== cat) return false;
+        if (ent && !(item.applicable_entities || []).includes(ent)) return false;
+        if (act && item.action_type !== act) return false;
+        if (st && getStatus(item.link, map) !== st) return false;
         if (!q) return true;
-        return [item.title, item.summary, item.category, item.source_type]
-          .join(" ").toLowerCase().includes(q);
+        return [
+          item.title, item.summary, item.category, item.action_owner,
+          item.deadline_cue, ...(item.applicable_entities || [])
+        ].join(" ").toLowerCase().includes(q);
       });
 
       document.getElementById("status").textContent =
-        `Showing ${filtered.length} of ${allItems.length} official circulars.`;
+        `Showing ${currentFiltered.length} of ${allItems.length} regulatory items.`;
 
-      document.getElementById("list").innerHTML = filtered.map(item => {
-        const regClass = item.regulator === "SEBI" ? "pill-sebi" : "pill-rbi";
+      document.getElementById("list").innerHTML = currentFiltered.map((item, idx) => {
+        const curStatus = getStatus(item.link, map);
+        const note = (map[item.link] && map[item.link].note) || "";
         return `
           <article class="item">
-            <div class="badges">
-              <span class="pill ${regClass}">${item.regulator}</span>
-              <span class="pill pill-cat">${item.category}</span>
-              <span class="meta">${item.published_date} · ${item.source_type}</span>
+            <div>
+              <div class="badges">
+                <span class="pill ${regClass(item.regulator)}">${item.regulator}</span>
+                <span class="pill ${impactClass(item.impact_level)}">${item.impact_level} Impact</span>
+                <span class="pill pill-cat">${item.action_type}</span>
+                <span class="meta">${item.published_date} · ${item.source_type}</span>
+              </div>
+              <a class="title" href="${item.link}" target="_blank" rel="noopener">${item.title} ↗</a>
+              ${item.summary ? `<div class="meta">${item.summary}</div>` : ""}
+              <div class="grid-meta">
+                <span><strong>Entities:</strong> ${(item.applicable_entities || []).join(", ")}</span>
+                <span><strong>Owner:</strong> ${item.action_owner}</span>
+                <span><strong>Effective/Deadline:</strong> ${item.deadline_cue}</span>
+              </div>
+              ${note ? `<div class="meta" style="margin-top:6px; color:#fde68a;">Note: ${note}</div>` : ""}
             </div>
-            <a class="title" href="${item.link}" target="_blank" rel="noopener">${item.title} ↗</a>
-            ${item.summary ? `<div class="meta">${item.summary}</div>` : ""}
+            <div class="triage-box">
+              <select class="row-status" data-link="${encodeURIComponent(item.link)}">
+                ${["Unreviewed","Under Review","Applicable — Action Needed","Compliant / Closed","Not Applicable"].map(opt =>
+                  `<option value="${opt}" ${opt === curStatus ? "selected" : ""}>${opt}</option>`
+                ).join("")}
+              </select>
+              <button class="btn btn-ghost open-brief" type="button" data-idx="${idx}">Open Compliance Brief</button>
+            </div>
           </article>
         `;
       }).join("");
+
+      document.querySelectorAll(".row-status").forEach(sel => {
+        sel.addEventListener("change", e => {
+          const link = decodeURIComponent(e.target.dataset.link);
+          saveTriageEntry(link, { status: e.target.value });
+          updateKPIs(window._feedHealth);
+        });
+      });
+
+      document.querySelectorAll(".open-brief").forEach(btn => {
+        btn.addEventListener("click", e => openBrief(currentFiltered[Number(e.target.dataset.idx)]));
+      });
+    }
+
+    function openBrief(item) {
+      const map = loadTriageMap();
+      const entry = map[item.link] || {};
+      activeLink = item.link;
+      document.getElementById("mTitle").textContent = item.title;
+      document.getElementById("mMeta").textContent = `${item.regulator} · ${item.source_type} · Published: ${item.published_date} · ${item.impact_level} Impact`;
+      document.getElementById("mSummary").textContent = item.summary || "No summary text provided in feed — open the official circular link for full text and annexures.";
+      document.getElementById("mEntities").textContent = (item.applicable_entities || []).join(", ");
+      document.getElementById("mOwner").textContent = item.action_owner;
+      document.getElementById("mDeadline").textContent = item.deadline_cue;
+      document.getElementById("mStatus").value = entry.status || "Unreviewed";
+      document.getElementById("mNote").value = entry.note || "";
+      document.getElementById("mLink").href = item.link;
+      const checks = entry.checks || [false, false, false, false];
+      document.querySelectorAll(".triage-chk").forEach(c => {
+        c.checked = Boolean(checks[Number(c.dataset.idx)]);
+      });
+      document.getElementById("briefModal").classList.add("open");
+    }
+
+    function exportAuditCSV() {
+      const map = loadTriageMap();
+      const headers = ["published_date","regulator","impact_level","action_type","applicable_entities","action_owner","deadline_cue","review_status","internal_note","title","link"];
+      const esc = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+      const rows = [headers.join(",")];
+      currentFiltered.forEach(item => {
+        const entry = map[item.link] || {};
+        rows.push([
+          item.published_date,
+          item.regulator,
+          item.impact_level,
+          item.action_type,
+          (item.applicable_entities || []).join("; "),
+          item.action_owner,
+          item.deadline_cue,
+          entry.status || "Unreviewed",
+          entry.note || "",
+          item.title,
+          item.link
+        ].map(esc).join(","));
+      });
+      const blob = new Blob([rows.join("\n")], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `fintech_compliance_audit_${new Date().toISOString().slice(0,10)}.csv`;
+      a.click();
     }
 
     async function init() {
       const resp = await fetch("./data/circulars.json");
       const data = await resp.json();
       allItems = data.circulars || [];
-      const cats = [...new Set(allItems.map(x => x.category))].sort();
-      const sel = document.getElementById("catFilter");
-      cats.forEach(c => {
+      window._feedHealth = data.feed_health || [];
+
+      const entities = [...new Set(allItems.flatMap(x => x.applicable_entities || []))].sort();
+      const eSel = document.getElementById("entityFilter");
+      entities.forEach(e => {
         const opt = document.createElement("option");
-        opt.value = c;
-        opt.textContent = c;
-        sel.appendChild(opt);
+        opt.value = e; opt.textContent = e; eSel.appendChild(opt);
       });
+
+      const actions = [...new Set(allItems.map(x => x.action_type))].sort();
+      const aSel = document.getElementById("actionFilter");
+      actions.forEach(a => {
+        const opt = document.createElement("option");
+        opt.value = a; opt.textContent = a; aSel.appendChild(opt);
+      });
+
+      updateKPIs(window._feedHealth);
       render();
     }
 
-    document.getElementById("q").addEventListener("input", render);
-    document.getElementById("regFilter").addEventListener("change", render);
-    document.getElementById("catFilter").addEventListener("change", render);
+    ["q","regFilter","entityFilter","actionFilter","statusFilter"].forEach(id => {
+      document.getElementById(id).addEventListener(id === "q" ? "input" : "change", render);
+    });
+    document.getElementById("exportAuditBtn").addEventListener("click", exportAuditCSV);
+    document.getElementById("mClose").addEventListener("click", () => document.getElementById("briefModal").classList.remove("open"));
+    document.getElementById("mSave").addEventListener("click", () => {
+      const checks = [...document.querySelectorAll(".triage-chk")].map(c => c.checked);
+      saveTriageEntry(activeLink, {
+        status: document.getElementById("mStatus").value,
+        note: document.getElementById("mNote").value.trim(),
+        checks
+      });
+      document.getElementById("briefModal").classList.remove("open");
+      updateKPIs(window._feedHealth);
+      render();
+    });
     init();
   </script>
 </body>
