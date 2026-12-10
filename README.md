@@ -23,10 +23,15 @@ Checking RBI, SEBI, PFRDA, and IFSCA manually every morning means opening 5+ por
 ## Latest Actionable Circulars
 
 <!-- CIRCULARS:START -->
-_Last synced: `2026-12-09T17:40:12Z` | Archived items: **76** (70 actionable, 6 routine/statistical) | Fresh feeds: **5/5**_
+_Last synced: `2026-12-10T07:13:25Z` | Archived items: **83** (75 actionable, 8 routine/statistical) | Fresh feeds: **5/5**_
 
 | Date | Regulator | Category | Impact | Title |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-10` | RBI | Uncategorized | High | [Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0) |
+| `2026-12-10` | RBI | FEMA & Forex | Medium | [Foreign Exchange Turnover Data: November 23, 2026 – November 27, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64168) |
+| `2026-12-10` | RBI | FEMA & Forex | Medium | [Foreign Exchange Turnover Data: November 16, 2026 – November 20, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64167) |
+| `2026-12-10` | RBI | FEMA & Forex | Medium | [Foreign Exchange Turnover Data: November 09, 2026 – November 13, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64166) |
+| `2026-12-10` | RBI | FEMA & Forex | Medium | [Foreign Exchange Turnover Data: November 02, 2026 – November 06, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64165) |
 | `2026-12-09` | RBI | Uncategorized | High | [Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154) |
 | `2026-12-09` | RBI | Uncategorized | High | [Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad – Extension of Period](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64153) |
 | `2026-12-09` | RBI | Uncategorized | High | [Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Kanaka Pattana Sahakara Bank Niyamita, Davangere - Extension of Period](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64158) |
@@ -37,11 +42,6 @@ _Last synced: `2026-12-09T17:40:12Z` | Archived items: **76** (70 actionable, 6 
 | `2026-12-04` | RBI | FEMA & Forex | High | [Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0) |
 | `2026-12-04` | RBI | Banking & NBFC | High | [Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0) |
 | `2026-12-04` | RBI | Uncategorized | Low | [Liquidity Adjustment Facility- Change in rates](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0) |
-| `2026-12-03` | RBI | FEMA & Forex | High | [Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0) |
-| `2026-12-03` | RBI | Capital Markets / SEBI | High | [Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0) |
-| `2026-11-30` | RBI | Uncategorized | High | [Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0) |
-| `2026-11-30` | RBI | FEMA & Forex | High | [Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0) |
-| `2026-11-13` | PFRDA | Pension & NPS | High | [Amendment to Circular dated 02.12.2025 regarding KYC requirements for NRI and OCI subscribers to NPS](https://www.pfrda.org.in/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps) |
 <!-- CIRCULARS:END -->
 
 ## Local Usage
