@@ -23,25 +23,25 @@ Checking RBI, SEBI, PFRDA, and IFSCA manually every morning means opening 5+ por
 ## Latest Actionable Circulars
 
 <!-- CIRCULARS:START -->
-_Last synced: `2026-12-10T07:13:25Z` | Archived items: **83** (75 actionable, 8 routine/statistical) | Fresh feeds: **5/5**_
+_Last synced: `2026-12-11T04:55:29Z` | Archived items: **107** (97 actionable, 10 routine/statistical) | Fresh feeds: **5/5**_
 
 | Date | Regulator | Category | Impact | Title |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-11` | RBI | Uncategorized | Low | [Result of Underwriting Auction conducted on December 11, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176) |
+| `2026-12-10` | RBI | Banking & NBFC | High | [Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0) |
+| `2026-12-10` | RBI | Uncategorized | High | [Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0) |
+| `2026-12-10` | RBI | Banking & NBFC | High | [Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0) |
+| `2026-12-10` | RBI | Banking & NBFC | High | [Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171) |
 | `2026-12-10` | RBI | Uncategorized | High | [Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0) |
+| `2026-12-10` | RBI | Uncategorized | High | [Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170) |
+| `2026-12-10` | RBI | Uncategorized | High | [Final Directions on Concentration Norms of RCBs](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173) |
+| `2026-12-10` | RBI | Uncategorized | High | [Developments in India’s Balance of Payments for the Month of October 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172) |
+| `2026-12-10` | RBI | Uncategorized | Low | [Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) |
 | `2026-12-10` | RBI | FEMA & Forex | Medium | [Foreign Exchange Turnover Data: November 23, 2026 – November 27, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64168) |
 | `2026-12-10` | RBI | FEMA & Forex | Medium | [Foreign Exchange Turnover Data: November 16, 2026 – November 20, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64167) |
 | `2026-12-10` | RBI | FEMA & Forex | Medium | [Foreign Exchange Turnover Data: November 09, 2026 – November 13, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64166) |
 | `2026-12-10` | RBI | FEMA & Forex | Medium | [Foreign Exchange Turnover Data: November 02, 2026 – November 06, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64165) |
-| `2026-12-09` | RBI | Uncategorized | High | [Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154) |
-| `2026-12-09` | RBI | Uncategorized | High | [Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad – Extension of Period](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64153) |
-| `2026-12-09` | RBI | Uncategorized | High | [Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Kanaka Pattana Sahakara Bank Niyamita, Davangere - Extension of Period](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64158) |
-| `2026-12-09` | RBI | Uncategorized | Low | [Treasury Bills: Full Auction Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64156) |
-| `2026-12-09` | RBI | Uncategorized | Low | [Second Meeting of Payments Regulatory Board](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162) |
-| `2026-12-08` | RBI | FEMA & Forex | High | [Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0) |
-| `2026-12-04` | RBI | Uncategorized | High | [Standing Liquidity Facility for Primary Dealers](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0) |
-| `2026-12-04` | RBI | FEMA & Forex | High | [Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0) |
-| `2026-12-04` | RBI | Banking & NBFC | High | [Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0) |
-| `2026-12-04` | RBI | Uncategorized | Low | [Liquidity Adjustment Facility- Change in rates](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0) |
+| `2026-12-10` | RBI | Uncategorized | Low | [Alteration in the name of “JSC VTB Bank” to “VTB Bank (Public Joint-Stock Company)” in the Second Schedule to the Reserve Bank of India Act, 1934](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64169) |
 <!-- CIRCULARS:END -->
 
 ## Local Usage
