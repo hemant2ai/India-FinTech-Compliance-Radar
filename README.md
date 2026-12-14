@@ -23,10 +23,11 @@ Checking RBI, SEBI, PFRDA, and IFSCA manually every morning means opening 5+ por
 ## Latest Actionable Circulars
 
 <!-- CIRCULARS:START -->
-_Last synced: `2026-12-14T02:49:14Z` | Archived items: **173** (154 actionable, 19 routine/statistical) | Fresh feeds: **5/5**_
+_Last synced: `2026-12-14T23:44:59Z` | Archived items: **182** (159 actionable, 23 routine/statistical) | Fresh feeds: **5/5**_
 
 | Date | Regulator | Category | Impact | Title |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-14` | RBI | Uncategorized | Low | [Result of the 14-day Variable Rate Repo (VRR) auction held on December 14, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191) |
 | `2026-12-11` | RBI | Banking & NBFC | High | [Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183) |
 | `2026-12-11` | RBI | Banking & NBFC | High | [Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183) |
 | `2026-12-11` | RBI | Uncategorized | High | [Reserve Bank of India imposes monetary penalty on Globe Fincap Limited](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184) |
@@ -41,7 +42,6 @@ _Last synced: `2026-12-14T02:49:14Z` | Archived items: **173** (154 actionable, 
 | `2026-12-11` | RBI | Capital Markets / SEBI | High | [RBI cancels Certificate of Registration of 36 NBFCs](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186) |
 | `2026-12-11` | RBI | Uncategorized | Low | [Result of Underwriting Auction conducted on December 11, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176) |
 | `2026-12-11` | RBI | Banking & NBFC | Low | [Auction of State Government Securities](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188) |
-| `2026-12-11` | RBI | Banking & NBFC | Low | [Auction of State Government Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188) |
 <!-- CIRCULARS:END -->
 
 ## Local Usage

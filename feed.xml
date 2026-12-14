@@ -4,7 +4,14 @@
     <title>India FinTech Compliance Radar (RBI, SEBI, PFRDA, IFSCA)</title>
     <link>https://www.rbi.org.in/</link>
     <description>Actionable Indian financial regulatory circulars (routine statistical noise filtered).</description>
-    <lastBuildDate>2026-12-14T02:49:14Z</lastBuildDate>
+    <lastBuildDate>2026-12-14T23:44:59Z</lastBuildDate>
+    <item>
+      <title>[RBI · Low · Uncategorized] Result of the 14-day Variable Rate Repo (VRR) auction held on December 14, 2026</title>
+      <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191</link>
+      <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191</guid>
+      <description>Action: Press Release / Update | Entities: All Regulated Entities | Owner: Finance &amp; Treasury. Tenor 14-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 47,797 Amount allotted (in ₹ crore) 47,797 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.02 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1713</description>
+      <pubDate>Mon, 14 Dec 2026 10:30:00</pubDate>
+    </item>
     <item>
       <title>[RBI · High · Banking &amp; NBFC] Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited</title>
       <link>http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183</link>
@@ -417,13 +424,6 @@
       <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028</guid>
       <description>Action: Mandatory / Direction | Entities: All Regulated Entities | Owner: Legal &amp; Compliance. The Reserve Bank of India had, on July 27, 2026 , issued the Draft (Securitisation Transactions) Amendment Directions for stakeholder feedback. 2. Feedback received on the draft Directions has been examined and consequent modifications, as deemed appropriate, have been suitably incorporated in the final Directions. A statement on the feedback received on the draft Directions is provided in the Ann</description>
       <pubDate>Mon, 23 Nov 2026 17:00:00</pubDate>
-    </item>
-    <item>
-      <title>[RBI · High · Uncategorized] RBI releases 2026 list of Domestic Systemically Important Banks (D-SIBs)</title>
-      <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025</link>
-      <guid isPermaLink="true">https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025</guid>
-      <description>Action: Mandatory / Direction | Entities: All Regulated Entities | Owner: Legal &amp; Compliance. State Bank of India, HDFC Bank, and ICICI Bank continue to be identified as Domestic Systemically Important Banks (D-SIBs) under the same bucketing structure as in the 2025 list of D-SIBs . The additional Common Equity Tier 1 (CET1) requirement for these D-SIBs will be in addition to the capital conservation buffer. The list of D-SIBs is as follows: Bucket Banks Additional Common Equity Tier 1 req</description>
-      <pubDate>Mon, 23 Nov 2026 16:30:00</pubDate>
     </item>
   </channel>
 </rss>
