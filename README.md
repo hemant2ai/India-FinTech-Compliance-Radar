@@ -23,25 +23,25 @@ Checking RBI, SEBI, PFRDA, and IFSCA manually every morning means opening 5+ por
 ## Latest Actionable Circulars
 
 <!-- CIRCULARS:START -->
-_Last synced: `2026-12-13T07:09:38Z` | Archived items: **163** (146 actionable, 17 routine/statistical) | Fresh feeds: **4/5**_
+_Last synced: `2026-12-14T02:49:14Z` | Archived items: **173** (154 actionable, 19 routine/statistical) | Fresh feeds: **5/5**_
 
 | Date | Regulator | Category | Impact | Title |
 | :--- | :--- | :--- | :--- | :--- |
 | `2026-12-11` | RBI | Banking & NBFC | High | [Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183) |
+| `2026-12-11` | RBI | Banking & NBFC | High | [Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183) |
 | `2026-12-11` | RBI | Uncategorized | High | [Reserve Bank of India imposes monetary penalty on Globe Fincap Limited](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184) |
+| `2026-12-11` | RBI | Uncategorized | High | [Reserve Bank of India imposes monetary penalty on Globe Fincap Limited](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184) |
 | `2026-12-11` | RBI | Uncategorized | High | [Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181) |
+| `2026-12-11` | RBI | Uncategorized | High | [Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181) |
 | `2026-12-11` | RBI | Uncategorized | High | [RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189) |
+| `2026-12-11` | RBI | Uncategorized | High | [RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189) |
 | `2026-12-11` | RBI | Uncategorized | High | [RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187) |
+| `2026-12-11` | RBI | Uncategorized | High | [RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187) |
 | `2026-12-11` | RBI | Capital Markets / SEBI | High | [RBI cancels Certificate of Registration of 36 NBFCs](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186) |
+| `2026-12-11` | RBI | Capital Markets / SEBI | High | [RBI cancels Certificate of Registration of 36 NBFCs](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186) |
 | `2026-12-11` | RBI | Uncategorized | Low | [Result of Underwriting Auction conducted on December 11, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176) |
 | `2026-12-11` | RBI | Banking & NBFC | Low | [Auction of State Government Securities](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188) |
-| `2026-12-11` | RBI | Banking & NBFC | Medium | [27 NBFCs surrender their Certificate of Registration to the RBI](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185) |
-| `2026-12-10` | RBI | Banking & NBFC | High | [Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0) |
-| `2026-12-10` | RBI | Banking & NBFC | High | [Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0) |
-| `2026-12-10` | RBI | Uncategorized | High | [Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0) |
-| `2026-12-10` | RBI | Uncategorized | High | [Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0) |
-| `2026-12-10` | RBI | Banking & NBFC | High | [Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0) |
-| `2026-12-10` | RBI | Banking & NBFC | High | [Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026](http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0) |
+| `2026-12-11` | RBI | Banking & NBFC | Low | [Auction of State Government Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188) |
 <!-- CIRCULARS:END -->
 
 ## Local Usage
