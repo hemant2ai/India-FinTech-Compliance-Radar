@@ -23,25 +23,25 @@ Checking RBI, SEBI, PFRDA, and IFSCA manually every morning means opening 5+ por
 ## Latest Actionable Circulars
 
 <!-- CIRCULARS:START -->
-_Last synced: `2026-12-16T08:13:19Z` | Archived items: **204** (176 actionable, 28 routine/statistical) | Fresh feeds: **5/5**_
+_Last synced: `2026-12-16T20:31:22Z` | Archived items: **212** (184 actionable, 28 routine/statistical) | Fresh feeds: **5/5**_
 
 | Date | Regulator | Category | Impact | Title |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-16` | RBI | Uncategorized | Low | [Treasury Bills: Full Auction Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205) |
 | `2026-12-16` | RBI | Uncategorized | Low | [Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203) |
-| `2026-12-15` | RBI | Uncategorized | High | [Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0) |
-| `2026-12-15` | RBI | Uncategorized | High | [Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0) |
+| `2026-12-16` | RBI | Uncategorized | Low | [Conversion/Switch of Government of India Dated Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206) |
+| `2026-12-15` | RBI | Compliance & KYC | High | [Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0) |
+| `2026-12-15` | RBI | Pension & NPS | High | [Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0) |
 | `2026-12-15` | RBI | Compliance & KYC | High | [Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0) |
 | `2026-12-15` | RBI | Pension & NPS | High | [Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0) |
 | `2026-12-15` | RBI | Pension & NPS | High | [Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0) |
-| `2026-12-15` | RBI | Uncategorized | High | [Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0) |
-| `2026-12-15` | RBI | Uncategorized | High | [Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0) |
+| `2026-12-15` | RBI | Pension & NPS | High | [Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0) |
+| `2026-12-15` | RBI | Pension & NPS | High | [Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0) |
 | `2026-12-15` | RBI | Uncategorized | High | [RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200) |
 | `2026-12-15` | RBI | Uncategorized | High | [RBI Issues Amendment Directions on ‘Branch Authorisation’](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201) |
 | `2026-12-15` | RBI | Uncategorized | Medium | [Swap Facility for FCNR (B) Deposits](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0) |
 | `2026-12-15` | RBI | Uncategorized | Low | [State Government Securities - Full Auction Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198) |
 | `2026-12-15` | RBI | Uncategorized | Low | [Result of Yield/Price Based Auction of State Government Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64197) |
-| `2026-12-14` | RBI | Uncategorized | Low | [Result of the 14-day Variable Rate Repo (VRR) auction held on December 14, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191) |
-| `2026-12-11` | RBI | Banking & NBFC | High | [Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited](http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183) |
 <!-- CIRCULARS:END -->
 
 ## Local Usage
