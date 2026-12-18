@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T02:58:27Z",
-  "count": 237,
-  "actionable_count": 207,
+  "generated_at": "2026-12-18T11:42:44Z",
+  "count": 248,
+  "actionable_count": 216,
   "feed_health": [
     {
       "source": "RBI Notifications",
@@ -16,8 +16,8 @@
       "regulator": "RBI",
       "status": "ok",
       "count": 10,
-      "latest_date": "2026-12-17",
-      "age_days": 1
+      "latest_date": "2026-12-18",
+      "age_days": 0
     },
     {
       "source": "SEBI Updates",
@@ -31,9 +31,9 @@
       "source": "PFRDA Portal",
       "regulator": "PFRDA",
       "status": "ok",
-      "count": 34,
-      "latest_date": "2026-12-17",
-      "age_days": 1
+      "count": 39,
+      "latest_date": "2026-12-18",
+      "age_days": 0
     },
     {
       "source": "IFSCA Portal",
@@ -45,6 +45,174 @@
     }
   ],
   "circulars": [
+    {
+      "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+      "regulator": "RBI",
+      "source_type": "RBI Press Releases",
+      "category": "Compliance & KYC",
+      "is_noise": false,
+      "action_type": "Mandatory / Direction",
+      "impact_level": "High",
+      "applicable_entities": [
+        "All Regulated Entities"
+      ],
+      "action_owner": "Operations & KYC",
+      "deadline_cue": "Check circular text",
+      "title": "626 th Meeting of Central Board of the Reserve Bank of India",
+      "summary": "The 626 th meeting of the Central Board of Directors of Reserve Bank of India was held today in Shillong under the Chairmanship of Shri Sanjay Malhotra, Governor. The Board discussed global and domestic economic situation and associated challenges. The Board reviewed the activities of select Central Office Departments as well as the draft Report on Trend and Progress of Banking in India, 2025-26. ",
+      "published_date": "2026-12-18",
+      "raw_pub_date": "Fri, 18 Dec 2026 12:40:00",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
+    },
+    {
+      "id": "PFRDA::https://www.pfrda.org.in/w/atal-pension-yojana-apy-crosses-historic-milestone-gross-enrolments-surpass-10-crore",
+      "regulator": "PFRDA",
+      "source_type": "PFRDA Circulars",
+      "category": "Pension & NPS",
+      "is_noise": false,
+      "action_type": "Mandatory / Direction",
+      "impact_level": "High",
+      "applicable_entities": [
+        "Pension & NPS (PoPs / CRAs)"
+      ],
+      "action_owner": "Legal & Compliance",
+      "deadline_cue": "Check circular text",
+      "title": "Atal Pension Yojana (APY) Crosses Historic Milestone: Gross Enrolments Surpass 10 Crore",
+      "summary": "",
+      "published_date": "2026-12-18",
+      "raw_pub_date": "18-12-2026",
+      "link": "https://www.pfrda.org.in/w/atal-pension-yojana-apy-crosses-historic-milestone-gross-enrolments-surpass-10-crore",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
+    },
+    {
+      "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
+      "regulator": "RBI",
+      "source_type": "RBI Press Releases",
+      "category": "Uncategorized",
+      "is_noise": false,
+      "action_type": "Press Release / Update",
+      "impact_level": "Low",
+      "applicable_entities": [
+        "All Regulated Entities"
+      ],
+      "action_owner": "Risk & Credit",
+      "deadline_cue": "Check circular text",
+      "title": "Result of Underwriting Auction conducted on December 18, 2026",
+      "summary": "In the underwriting auction conducted on December 18, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government securities, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Primary Dealers as given below: Nomenclature of the Security Notified Amount (₹ crore) Minimum Underwriting Commitment (MUC) Amount (₹ crore) Additional Competitiv",
+      "published_date": "2026-12-18",
+      "raw_pub_date": "Fri, 18 Dec 2026 10:30:00",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
+    },
+    {
+      "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "regulator": "RBI",
+      "source_type": "RBI Press Releases",
+      "category": "Uncategorized",
+      "is_noise": false,
+      "action_type": "Press Release / Update",
+      "impact_level": "Low",
+      "applicable_entities": [
+        "All Regulated Entities"
+      ],
+      "action_owner": "Legal & Compliance",
+      "deadline_cue": "Check circular text",
+      "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+      "summary": "",
+      "published_date": "2026-12-18",
+      "raw_pub_date": "Fri, 18 Dec 2026 17:00:00",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
+    },
+    {
+      "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
+      "regulator": "RBI",
+      "source_type": "RBI Press Releases",
+      "category": "Uncategorized",
+      "is_noise": false,
+      "action_type": "Press Release / Update",
+      "impact_level": "Low",
+      "applicable_entities": [
+        "All Regulated Entities"
+      ],
+      "action_owner": "Risk & Credit",
+      "deadline_cue": "Check circular text",
+      "title": "Government Stock - Full Auction Results",
+      "summary": "(Amount in ₹ Crore) Auction Results 6.53% GS 2031 7.71% GS 2066 I. Notified Amount 19,000 14,000 II. Competitive Bids Received (i) Number 262 254 (ii) Amount 50,658.000 32,198.000 III. Cut-off price (₹) / Yield 97.59 99.38 (YTM: 7.1378%) (YTM: 7.7597%) IV. Competitive Bids Accepted (i) Number 92 108 (ii) Amount 18,991.977 13,966.611 V. Partial Allotment Percentage of Competitive Bids 46.5752% 39.4",
+      "published_date": "2026-12-18",
+      "raw_pub_date": "Fri, 18 Dec 2026 15:05:00",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
+    },
+    {
+      "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
+      "regulator": "RBI",
+      "source_type": "RBI Press Releases",
+      "category": "Uncategorized",
+      "is_noise": false,
+      "action_type": "Press Release / Update",
+      "impact_level": "Low",
+      "applicable_entities": [
+        "All Regulated Entities"
+      ],
+      "action_owner": "Finance & Treasury",
+      "deadline_cue": "Check circular text",
+      "title": "Government Stock - Auction Results: Cut-off",
+      "summary": "6.53% GS 2031 7.71% GS 2066 I. Notified Amount ₹19,000 crore ₹14,000 crore II. Cut off Price (₹) / Implicit Yield at cut-off 97.59/7.1378% 99.38/7.7597% III. Amount accepted in the auction ₹19,000 crore ₹14,000 crore IV. Devolvement on Primary Dealers NIL NIL Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1740",
+      "published_date": "2026-12-18",
+      "raw_pub_date": "Fri, 18 Dec 2026 14:15:00",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
+    },
+    {
+      "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+      "regulator": "RBI",
+      "source_type": "RBI Press Releases",
+      "category": "Routine / Statistical",
+      "is_noise": true,
+      "action_type": "Routine / Statistical",
+      "impact_level": "Low",
+      "applicable_entities": [
+        "All Regulated Entities"
+      ],
+      "action_owner": "Risk & Credit",
+      "deadline_cue": "Check circular text",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "summary": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Dec. 12 Dec. 4 Dec. 11 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 26355 34444 24075 -10368 -2279 * Data are provisional; difference, if any, is due to rounding off. 2. Foreign Exchange Reserves* Item As on December 11, 2026 Variation over Week End-March 2026 Ye",
+      "published_date": "2026-12-18",
+      "raw_pub_date": "Fri, 18 Dec 2026 17:00:00",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
+    },
+    {
+      "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
+      "regulator": "RBI",
+      "source_type": "RBI Press Releases",
+      "category": "Routine / Statistical",
+      "is_noise": true,
+      "action_type": "Routine / Statistical",
+      "impact_level": "Low",
+      "applicable_entities": [
+        "Capital Markets (Brokers / AIF / MF)"
+      ],
+      "action_owner": "Risk & Credit",
+      "deadline_cue": "Check circular text",
+      "title": "Money Market Operations as on December 17, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,39,322.99 6.04 4.80-8.25 I. Call Money 16,375.45 6.11 4.80-6.30 II. Triparty Repo 5,20,570.70 6.00 5.30-6.22 III. Market Repo 1,92,039.24 6.12 5.00-6.40 IV. Repo in Corporate Bond 10,337.60 6.36 6.18-8.25 B. Term Segment I. Notice Money ** 191.",
+      "published_date": "2026-12-18",
+      "raw_pub_date": "Fri, 18 Dec 2026 09:00:00",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
+    },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
       "regulator": "RBI",
@@ -85,7 +253,7 @@
       "raw_pub_date": "Thu, 17 Dec 2026 17:35:00",
       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211",
@@ -127,7 +295,7 @@
       "raw_pub_date": "Thu, 17 Dec 2026 17:00:00",
       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
       "first_seen": "2026-12-17T12:00:00Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
@@ -148,7 +316,7 @@
       "raw_pub_date": "17-12-2026",
       "link": "https://pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
       "first_seen": "2026-12-17T12:00:00Z",
-      "last_seen": "2026-12-17T21:35:59Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
@@ -170,6 +338,27 @@
       "link": "https://www.pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
       "first_seen": "2026-12-18T02:58:27Z",
       "last_seen": "2026-12-18T02:58:27Z"
+    },
+    {
+      "id": "PFRDA::https://www.pfrda.org.in/w/circular-clarification-on-charge-structure-of-cras-under-the-pension-schemes-regulated-by-pfrda",
+      "regulator": "PFRDA",
+      "source_type": "PFRDA Circulars",
+      "category": "Pension & NPS",
+      "is_noise": false,
+      "action_type": "Mandatory / Direction",
+      "impact_level": "High",
+      "applicable_entities": [
+        "Pension & NPS (PoPs / CRAs)"
+      ],
+      "action_owner": "Legal & Compliance",
+      "deadline_cue": "Check circular text",
+      "title": "Circular- Clarification on Charge Structure of CRAs under the pension schemes regulated by PFRDA",
+      "summary": "",
+      "published_date": "2026-12-17",
+      "raw_pub_date": "17-12-2026",
+      "link": "https://www.pfrda.org.in/w/circular-clarification-on-charge-structure-of-cras-under-the-pension-schemes-regulated-by-pfrda",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209",
@@ -211,7 +400,7 @@
       "raw_pub_date": "Thu, 17 Dec 2026 19:00:00",
       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
@@ -379,7 +568,7 @@
       "raw_pub_date": "Tue, 15 Dec 2026 19:20:00",
       "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
@@ -402,7 +591,7 @@
       "raw_pub_date": "Tue, 15 Dec 2026 19:20:00",
       "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
@@ -423,7 +612,7 @@
       "raw_pub_date": "Tue, 15 Dec 2026 19:20:00",
       "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
@@ -446,7 +635,7 @@
       "raw_pub_date": "Tue, 15 Dec 2026 19:20:00",
       "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
@@ -469,7 +658,7 @@
       "raw_pub_date": "Tue, 15 Dec 2026 19:20:00",
       "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
@@ -492,7 +681,7 @@
       "raw_pub_date": "Tue, 15 Dec 2026 19:20:00",
       "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
@@ -515,7 +704,7 @@
       "raw_pub_date": "Tue, 15 Dec 2026 19:20:00",
       "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
@@ -578,7 +767,7 @@
       "raw_pub_date": "Tue, 15 Dec 2026 17:05:00",
       "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
@@ -1271,7 +1460,7 @@
       "raw_pub_date": "Thu, 10 Dec 2026 18:00:00",
       "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
       "first_seen": "2026-12-11T04:55:29Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
@@ -1313,7 +1502,7 @@
       "raw_pub_date": "Thu, 10 Dec 2026 18:00:00",
       "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
       "first_seen": "2026-12-11T04:55:29Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
@@ -2557,7 +2746,7 @@
       "raw_pub_date": "13-11-2026",
       "link": "https://www.pfrda.org.in/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/w/press-release-pfrda-to-observe-children-s-financial-security-week-from-12-20-november-2026-campaign-to-promote-early-financial-planning-and-awareness-of-nps-vatsalya-2",
@@ -2578,7 +2767,7 @@
       "raw_pub_date": "12-11-2026",
       "link": "https://www.pfrda.org.in/w/press-release-pfrda-to-observe-children-s-financial-security-week-from-12-20-november-2026-campaign-to-promote-early-financial-planning-and-awareness-of-nps-vatsalya-2",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0",
@@ -2664,7 +2853,7 @@
       "raw_pub_date": "02-11-2026",
       "link": "https://www.pfrda.org.in/w/amendment-to-the-circular-on-the-standardised-framework-for-classification-and-presentation-of-schemes-under-the-nps",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
@@ -2706,7 +2895,7 @@
       "raw_pub_date": "30-10-2026",
       "link": "https://www.pfrda.org.in/w/operationalisation-of-ups-jeewan-setu-digital-life-certificate-di-c-facility-for-pensioners-under-the-unified-pension-scheme-ups-reg.",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/w/press-release-star-nps-taking-nps-distribution-across-every-socioeconomic-stratum",
@@ -2727,7 +2916,7 @@
       "raw_pub_date": "28-10-2026",
       "link": "https://www.pfrda.org.in/w/press-release-star-nps-taking-nps-distribution-across-every-socioeconomic-stratum",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "RBI::https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
@@ -2790,7 +2979,7 @@
       "raw_pub_date": "26-10-2026",
       "link": "https://www.pfrda.org.in/w/charge-structure-applicable-to-pops-for-all-schemes-under-nps-and-nps-lite-1",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/w/clarification-regarding-applicability-of-incentive-to-pops-for-nps-enrolment-facilitated-through-fpos-vide-circular-no.-pfrda202523nps-agri01-dated-15th-december-2025-extension-to-nps",
@@ -2832,7 +3021,7 @@
       "raw_pub_date": "08-07-2026",
       "link": "https://www.pfrda.org.in/w/press-release-pfrda-sets-up-ascend-panel-to-bridge-global-pension-funds-with-indian-pension-funds-of-nps",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/w/government-extends-additional-nps-investment-choices-to-employees-of-central-autonomous-bodies-cabs-",
@@ -2853,7 +3042,7 @@
       "raw_pub_date": "07-07-2026",
       "link": "https://www.pfrda.org.in/w/government-extends-additional-nps-investment-choices-to-employees-of-central-autonomous-bodies-cabs-",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/w/pfrda-launches-ai-powered-pfrda-pension-sahayak-portal-to-transform-pension-grievance-redressal-1",
@@ -2916,7 +3105,7 @@
       "raw_pub_date": "16 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
       "first_seen": "2026-12-16T20:31:22Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
@@ -2958,7 +3147,7 @@
       "raw_pub_date": "",
       "link": "https://www.pfrda.org.in/en/web/pfrda/w/pre-bid-query-response-request-for-proposal-for-appointment-of-public-relations-pr-and-social-media-agency-dated-16-oct-2026",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/en/web/pfrda/w/pension-bulletin-august-2026",
@@ -2979,7 +3168,7 @@
       "raw_pub_date": "",
       "link": "https://www.pfrda.org.in/en/web/pfrda/w/pension-bulletin-august-2026",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/en/web/pfrda/w/operationalisation-of-ups-jeewan-setu-digital-life-certificate-di-c-facility-for-pensioners-under-the-unified-pension-scheme-ups-reg.",
@@ -3000,7 +3189,7 @@
       "raw_pub_date": "",
       "link": "https://www.pfrda.org.in/en/web/pfrda/w/operationalisation-of-ups-jeewan-setu-digital-life-certificate-di-c-facility-for-pensioners-under-the-unified-pension-scheme-ups-reg.",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/en/web/pfrda/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
@@ -3021,7 +3210,7 @@
       "raw_pub_date": "",
       "link": "https://www.pfrda.org.in/en/web/pfrda/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028",
       "first_seen": "2026-12-17T12:00:00Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/en/web/pfrda/w/consolidated-pre-bid-queries-and-responses-on-limited-tender-enquiry-on-creative-content-development-language-adaptation-and-social-media-management-services-for-promotion-of-tatkal-npsnps-sanchay",
@@ -3042,7 +3231,28 @@
       "raw_pub_date": "",
       "link": "https://www.pfrda.org.in/en/web/pfrda/w/consolidated-pre-bid-queries-and-responses-on-limited-tender-enquiry-on-creative-content-development-language-adaptation-and-social-media-management-services-for-promotion-of-tatkal-npsnps-sanchay",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
+    },
+    {
+      "id": "PFRDA::https://www.pfrda.org.in/en/web/pfrda/w/circular-clarification-on-charge-structure-of-cras-under-the-pension-schemes-regulated-by-pfrda",
+      "regulator": "PFRDA",
+      "source_type": "PFRDA Circulars",
+      "category": "Pension & NPS",
+      "is_noise": false,
+      "action_type": "Mandatory / Direction",
+      "impact_level": "High",
+      "applicable_entities": [
+        "Pension & NPS (PoPs / CRAs)"
+      ],
+      "action_owner": "Legal & Compliance",
+      "deadline_cue": "Check circular text",
+      "title": "Circular- Clarification on Charge Structure of CRAs under the pension schemes regulated by PFRDA",
+      "summary": "",
+      "published_date": "unknown",
+      "raw_pub_date": "",
+      "link": "https://www.pfrda.org.in/en/web/pfrda/w/circular-clarification-on-charge-structure-of-cras-under-the-pension-schemes-regulated-by-pfrda",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/en/web/pfrda/w/charge-structure-applicable-to-pops-for-all-schemes-under-nps-and-nps-lite-1",
@@ -3063,7 +3273,28 @@
       "raw_pub_date": "",
       "link": "https://www.pfrda.org.in/en/web/pfrda/w/charge-structure-applicable-to-pops-for-all-schemes-under-nps-and-nps-lite-1",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
+    },
+    {
+      "id": "PFRDA::https://www.pfrda.org.in/en/web/pfrda/w/atal-pension-yojana-apy-crosses-historic-milestone-gross-enrolments-surpass-10-crore",
+      "regulator": "PFRDA",
+      "source_type": "PFRDA Circulars",
+      "category": "Pension & NPS",
+      "is_noise": false,
+      "action_type": "Mandatory / Direction",
+      "impact_level": "High",
+      "applicable_entities": [
+        "Pension & NPS (PoPs / CRAs)"
+      ],
+      "action_owner": "Legal & Compliance",
+      "deadline_cue": "Check circular text",
+      "title": "Atal Pension Yojana (APY) Crosses Historic Milestone: Gross Enrolments Surpass 10 Crore",
+      "summary": "",
+      "published_date": "unknown",
+      "raw_pub_date": "",
+      "link": "https://www.pfrda.org.in/en/web/pfrda/w/atal-pension-yojana-apy-crosses-historic-milestone-gross-enrolments-surpass-10-crore",
+      "first_seen": "2026-12-18T11:42:44Z",
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/en/web/pfrda/w/amendment-to-the-circular-on-the-standardised-framework-for-classification-and-presentation-of-schemes-under-the-nps",
@@ -3084,7 +3315,7 @@
       "raw_pub_date": "",
       "link": "https://www.pfrda.org.in/en/web/pfrda/w/amendment-to-the-circular-on-the-standardised-framework-for-classification-and-presentation-of-schemes-under-the-nps",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/en/web/pfrda/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps",
@@ -3097,15 +3328,15 @@
       "applicable_entities": [
         "Pension & NPS (PoPs / CRAs)"
       ],
-      "action_owner": "Operations & KYC",
+      "action_owner": "Legal & Compliance",
       "deadline_cue": "Check circular text",
-      "title": "Amendment to Circular dated 02.12.2025 regarding KYC requirements for NRI and OCI subscribers to NPS",
+      "title": "Amendment to Circular dated 02.12.2025...",
       "summary": "",
       "published_date": "unknown",
       "raw_pub_date": "",
       "link": "https://www.pfrda.org.in/en/web/pfrda/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "IFSCA::https://ifsca.gov.in/Legal/Index?MId=5Wq%20cbnMLQo=",
@@ -3147,7 +3378,7 @@
       "raw_pub_date": "",
       "link": "https://ifsca.gov.in/Legal/Index?MId=%20w72ZIpGQb0=",
       "first_seen": "2026-12-11T22:35:20Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "IFSCA::https://ifsca.gov.in/Legal/Index?MId=3gvWyHGZ1TI=",
@@ -3168,7 +3399,7 @@
       "raw_pub_date": "",
       "link": "https://ifsca.gov.in/Legal/Index?MId=3gvWyHGZ1TI=",
       "first_seen": "2026-12-11T22:35:20Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "IFSCA::https://ifsca.gov.in/Legal/Index?MId=7mer%201NZ3CQ=",
@@ -3231,7 +3462,7 @@
       "raw_pub_date": "",
       "link": "https://ifsca.gov.in/Legal/Index/TCce8MyOmco=",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-aavishkaar-india-micro-venture-capital-fund_106335.html",
@@ -3252,7 +3483,7 @@
       "raw_pub_date": "16 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-aavishkaar-india-micro-venture-capital-fund_106335.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-stakeboat-capital-trust-ii_106334.html",
@@ -3273,7 +3504,7 @@
       "raw_pub_date": "16 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-stakeboat-capital-trust-ii_106334.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html",
@@ -3315,7 +3546,7 @@
       "raw_pub_date": "14 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
       "first_seen": "2026-12-14T23:44:59Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
@@ -3336,7 +3567,7 @@
       "raw_pub_date": "14 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
       "first_seen": "2026-12-14T23:44:59Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html",
@@ -3462,7 +3693,7 @@
       "raw_pub_date": "15 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-under-certificate-no-9318-of-2026-_106207.html",
@@ -3504,7 +3735,7 @@
       "raw_pub_date": "16 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9321-of-2026-drawn-against-natasha-sinha-aaups3146b-in-the-matter-of-mideast-integrated-steel-limited-misl-_106303.html",
       "first_seen": "2026-12-16T20:31:22Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
@@ -3525,7 +3756,7 @@
       "raw_pub_date": "16 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
       "first_seen": "2026-12-16T20:31:22Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-10-2026-issued-under-rc-no-9219-of-2026-drawn-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106187.html",
@@ -3609,7 +3840,7 @@
       "raw_pub_date": "15 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9336-of-2026-dated-december-10-2026-issued-to-ms-prasanna-lakshmi-atluri-butpa3403m-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-resear-_106183.html",
@@ -3756,7 +3987,7 @@
       "raw_pub_date": "16 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html",
       "first_seen": "2026-12-16T20:31:22Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
@@ -3777,7 +4008,7 @@
       "raw_pub_date": "15 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
@@ -3798,7 +4029,7 @@
       "raw_pub_date": "15 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
       "first_seen": "2026-12-15T17:23:13Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-15926-of-2026-dated-december-07-2026-against-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106179.html",
@@ -3840,7 +4071,7 @@
       "raw_pub_date": "15 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15936-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc962-_106330.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15934-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisor-_106328.html",
@@ -3861,7 +4092,7 @@
       "raw_pub_date": "15 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15934-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisor-_106328.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15932-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4-_106351.html",
@@ -3882,7 +4113,7 @@
       "raw_pub_date": "14 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15932-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4-_106351.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15935-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc9620a-anku-_106326.html",
@@ -3903,7 +4134,7 @@
       "raw_pub_date": "15 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15935-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc9620a-anku-_106326.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15933-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisory-service-_106324.html",
@@ -3924,7 +4155,7 @@
       "raw_pub_date": "15 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15933-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisory-service-_106324.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15931-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4055c-vi-_106322.html",
@@ -3945,7 +4176,7 @@
       "raw_pub_date": "14 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15931-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4055c-vi-_106322.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106234.html",
@@ -4071,7 +4302,7 @@
       "raw_pub_date": "17 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-17-12-2026-against-pratik-rameshchandra-shah-pan-alwps7673q-defaulter-in-the-matter-of-platinum-corporations-ltd-under-recovery-certificate-no-582-of-2015_106337.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html",
@@ -4092,7 +4323,7 @@
       "raw_pub_date": "17 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-aditya-n-agarwal-pan-aktpa4024b-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9310-of-2026_106318.html",
@@ -4113,7 +4344,7 @@
       "raw_pub_date": "17 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-aditya-n-agarwal-pan-aktpa4024b-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9310-of-2026_106318.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-secunderabad-healthcare-limited-defaulter-pan-aaccs8246b-in-the-matter-of-secunderabad-healthcare-limited-under-recovery-certificate-no-7734-of-2024_106242.html",
@@ -4281,7 +4512,7 @@
       "raw_pub_date": "11 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
       "first_seen": "2026-12-11T22:35:20Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf",
@@ -4470,7 +4701,7 @@
       "raw_pub_date": "17 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7189-of-2026-filed-by-ajay-singh_106348.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
@@ -4491,7 +4722,7 @@
       "raw_pub_date": "17 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7187-of-2026-filed-by-akshay-naresh-sikchi_106346.html",
@@ -4512,7 +4743,7 @@
       "raw_pub_date": "17 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7187-of-2026-filed-by-akshay-naresh-sikchi_106346.html",
       "first_seen": "2026-12-17T17:45:07Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
@@ -4533,7 +4764,7 @@
       "raw_pub_date": "14 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
       "first_seen": "2026-12-14T23:44:59Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha_106271.html",
@@ -4554,7 +4785,7 @@
       "raw_pub_date": "14 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha_106271.html",
       "first_seen": "2026-12-14T23:44:59Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
@@ -4575,7 +4806,7 @@
       "raw_pub_date": "11 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
       "first_seen": "2026-12-11T22:35:20Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7183-of-2026-filed-by-sristi-nimodia_106228.html",
@@ -4596,7 +4827,7 @@
       "raw_pub_date": "11 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7183-of-2026-filed-by-sristi-nimodia_106228.html",
       "first_seen": "2026-12-11T22:35:20Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
@@ -4617,7 +4848,7 @@
       "raw_pub_date": "11 Dec, 2026 +0530",
       "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
       "first_seen": "2026-12-11T22:35:20Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "SEBI::https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7181-of-2026-filed-by-abhishek-kumar-shaw_106225.html",
@@ -4890,7 +5121,7 @@
       "raw_pub_date": "",
       "link": "https://www.pfrda.org.in/en/web/pfrda/w/press-release-pfrda-to-observe-children-s-financial-security-week-from-12-20-november-2026-campaign-to-promote-early-financial-planning-and-awareness-of-nps-vatsalya-2",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "PFRDA::https://www.pfrda.org.in/en/web/pfrda/w/press-release-star-nps-taking-nps-distribution-across-every-socioeconomic-stratum",
@@ -4911,7 +5142,7 @@
       "raw_pub_date": "",
       "link": "https://www.pfrda.org.in/en/web/pfrda/w/press-release-star-nps-taking-nps-distribution-across-every-socioeconomic-stratum",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "IFSCA::https://ifsca.gov.in/PressRelease/Index?MId=F5XI%203B1kU8=",
@@ -4932,7 +5163,7 @@
       "raw_pub_date": "",
       "link": "https://ifsca.gov.in/PressRelease/Index?MId=F5XI%203B1kU8=",
       "first_seen": "2026-12-11T04:55:29Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "IFSCA::https://ifsca.gov.in/PressRelease/Index?MId=YudcGeZKXZA=",
@@ -4953,7 +5184,7 @@
       "raw_pub_date": "",
       "link": "https://ifsca.gov.in/PressRelease/Index?MId=YudcGeZKXZA=",
       "first_seen": "2026-12-16T20:31:22Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "IFSCA::https://ifsca.gov.in/PressRelease/Index?MId=3qEh9Tw8Eng=",
@@ -4974,7 +5205,7 @@
       "raw_pub_date": "",
       "link": "https://ifsca.gov.in/PressRelease/Index?MId=3qEh9Tw8Eng=",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "IFSCA::https://ifsca.gov.in/PressRelease/Index?MId=gNoVXaYJc3g=",
@@ -4995,7 +5226,7 @@
       "raw_pub_date": "",
       "link": "https://ifsca.gov.in/PressRelease/Index?MId=gNoVXaYJc3g=",
       "first_seen": "2026-12-16T20:31:22Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "IFSCA::https://ifsca.gov.in/PressRelease/Index?MId=8p4C9t5GKC4=",
@@ -5016,7 +5247,7 @@
       "raw_pub_date": "",
       "link": "https://ifsca.gov.in/PressRelease/Index?MId=8p4C9t5GKC4=",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     },
     {
       "id": "IFSCA::https://ifsca.gov.in/PressRelease/Index?MId=oqT036SQBVw=",
@@ -5037,7 +5268,7 @@
       "raw_pub_date": "",
       "link": "https://ifsca.gov.in/PressRelease/Index?MId=oqT036SQBVw=",
       "first_seen": "2026-12-09T17:40:12Z",
-      "last_seen": "2026-12-18T02:58:27Z"
+      "last_seen": "2026-12-18T11:42:44Z"
     }
   ]
 }

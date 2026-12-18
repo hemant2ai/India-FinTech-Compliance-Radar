@@ -23,25 +23,25 @@ Checking RBI, SEBI, PFRDA, and IFSCA manually every morning means opening 5+ por
 ## Latest Actionable Circulars
 
 <!-- CIRCULARS:START -->
-_Last synced: `2026-12-18T02:58:27Z` | Archived items: **237** (207 actionable, 30 routine/statistical) | Fresh feeds: **5/5**_
+_Last synced: `2026-12-18T11:42:44Z` | Archived items: **248** (216 actionable, 32 routine/statistical) | Fresh feeds: **5/5**_
 
 | Date | Regulator | Category | Impact | Title |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-18` | RBI | Compliance & KYC | High | [626 th Meeting of Central Board of the Reserve Bank of India](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217) |
+| `2026-12-18` | PFRDA | Pension & NPS | High | [Atal Pension Yojana (APY) Crosses Historic Milestone: Gross Enrolments Surpass 10 Crore](https://www.pfrda.org.in/w/atal-pension-yojana-apy-crosses-historic-milestone-gross-enrolments-surpass-10-crore) |
+| `2026-12-18` | RBI | Uncategorized | Low | [Result of Underwriting Auction conducted on December 18, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216) |
+| `2026-12-18` | RBI | Uncategorized | Low | [Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220) |
+| `2026-12-18` | RBI | Uncategorized | Low | [Government Stock - Full Auction Results](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219) |
+| `2026-12-18` | RBI | Uncategorized | Low | [Government Stock - Auction Results: Cut-off](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218) |
 | `2026-12-17` | RBI | Uncategorized | High | [RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208) |
 | `2026-12-17` | RBI | Uncategorized | High | [RBI imposes monetary penalty on Sai Sanjivani Co-operative Bank Ltd](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213) |
 | `2026-12-17` | RBI | Uncategorized | High | [Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Valsad Mahila Nagrik Sahakari Bank Ltd., Valsad Gujarat– Extension of period](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211) |
 | `2026-12-17` | RBI | Uncategorized | High | [Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gauhati Co-operative Urban Bank Ltd., Guwahati – Extension of period](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212) |
 | `2026-12-17` | PFRDA | Pension & NPS | High | [Corrigendum- Request for Proposal for Appointment of Chartered Accountant or Cost Accountant Firm as Concurrent Auditor of PFRDA from January 2027 to September 2028](https://pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028) |
 | `2026-12-17` | PFRDA | Pension & NPS | High | [Corrigendum- Request for Proposal for Appointment of Chartered Accountant or Cost Accountant Firm as Concurrent Auditor of PFRDA from January 2027 to September 2028](https://www.pfrda.org.in/w/corrigendum-request-for-proposal-for-appointment-of-chartered-accountant-or-cost-accountant-firm-as-concurrent-auditor-of-pfrda-from-january-2027-to-september-2028) |
+| `2026-12-17` | PFRDA | Pension & NPS | High | [Circular- Clarification on Charge Structure of CRAs under the pension schemes regulated by PFRDA](https://www.pfrda.org.in/w/circular-clarification-on-charge-structure-of-cras-under-the-pension-schemes-regulated-by-pfrda) |
 | `2026-12-17` | RBI | Uncategorized | Low | [Result of the 14-day Variable Rate Repo (VRR) auction held on December 17, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209) |
 | `2026-12-17` | RBI | Uncategorized | Low | [Governor’s Interaction with MSMEs and Banks](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214) |
-| `2026-12-16` | RBI | Uncategorized | Low | [Treasury Bills: Full Auction Result](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205) |
-| `2026-12-16` | RBI | Uncategorized | Low | [Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203) |
-| `2026-12-16` | RBI | Uncategorized | Low | [Conversion/Switch of Government of India Dated Securities](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206) |
-| `2026-12-15` | RBI | Compliance & KYC | High | [Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0) |
-| `2026-12-15` | RBI | Pension & NPS | High | [Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0) |
-| `2026-12-15` | RBI | Compliance & KYC | High | [Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0) |
-| `2026-12-15` | RBI | Pension & NPS | High | [Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0) |
 <!-- CIRCULARS:END -->
 
 ## Local Usage
