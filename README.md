@@ -23,7 +23,7 @@ Checking RBI, SEBI, PFRDA, and IFSCA manually every morning means opening 5+ por
 ## Latest Actionable Circulars
 
 <!-- CIRCULARS:START -->
-_Last synced: `2026-12-18T21:23:47Z` | Archived items: **267** (234 actionable, 33 routine/statistical) | Fresh feeds: **5/5**_
+_Last synced: `2026-12-19T02:54:57Z` | Archived items: **267** (234 actionable, 33 routine/statistical) | Fresh feeds: **5/5**_
 
 | Date | Regulator | Category | Impact | Title |
 | :--- | :--- | :--- | :--- | :--- |
